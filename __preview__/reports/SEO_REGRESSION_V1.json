@@ -1,0 +1,121 @@
+{
+  "version": "1.0",
+  "name": "ABT_SEO_REGRESSION_V1",
+  "generated_at": "2026-12-17T06:23:12Z",
+  "coverage": {
+    "detail_pages": 48,
+    "no_sampling": true,
+    "homes": 12,
+    "sections": 2,
+    "languages": [
+      "en",
+      "fr",
+      "de",
+      "es",
+      "pt-br",
+      "ja",
+      "ko",
+      "vi",
+      "th",
+      "id",
+      "ar",
+      "zh"
+    ]
+  },
+  "canonical_origin": "https://autobridgetrade.top/",
+  "checks": [
+    {
+      "id": 1,
+      "name": "http_response_and_crawlability",
+      "rule": "48 detail pages + 12 homes + 2 sections return HTTP 200 local preview; content in initial HTML; no JS-only body"
+    },
+    {
+      "id": 2,
+      "name": "title_meta_description_unique",
+      "rule": "each page has non-empty <title> and meta description; 48 titles unique; 48 descriptions unique"
+    },
+    {
+      "id": 3,
+      "name": "single_h1_and_heading_hierarchy",
+      "rule": "exactly one H1 per page; H2/H3 hierarchy valid and non-skipping in body; H1 equals frozen h1"
+    },
+    {
+      "id": 4,
+      "name": "self_referencing_canonical",
+      "rule": "link rel=canonical equals production origin + /{lang}/{slug}"
+    },
+    {
+      "id": 5,
+      "name": "hreflang_12_and_x_default_closed",
+      "rule": "13 alternate links (12 languages + x-default -> /en/{slug}); each language page reciprocally returns to all 12 and x-default"
+    },
+    {
+      "id": 6,
+      "name": "crawlable_language_switch_links",
+      "rule": "12 real a[href] language links exist in DOM before JS; href points to /{code}/{same slug}; JS creates single select; noJS fallback visible; head links match"
+    },
+    {
+      "id": 7,
+      "name": "structured_data_article_and_breadcrumb",
+      "rule": "Article and BreadcrumbList JSON-LD valid JSON, fields match visible title/description/canonical/image; breadcrumb items match visible breadcrumbs"
+    },
+    {
+      "id": 8,
+      "name": "image_alt_entity_dimensions_accessibility",
+      "rule": "every img has non-empty alt matching frozen image alt; width/height match frozen pixel; hero eager, inline lazy; og:image:alt matches hero alt"
+    },
+    {
+      "id": 9,
+      "name": "open_graph_social_metadata",
+      "rule": "og:type, og:title, og:description, og:url, og:image, og:image:alt, og:image:width/height and twitter card/image/alt present"
+    },
+    {
+      "id": 10,
+      "name": "sources_body_related_links",
+      "rule": "source cards link exact frozen URLs (516 total); body/table/figure source links valid; related links resolve in preview"
+    },
+    {
+      "id": 11,
+      "name": "entrypoints_home_section_breadcrumb_internal_links",
+      "rule": "all 48 pages reachable from 12 homepages/2 section indexes/cards; breadcrumb links resolve; no link points to external formal site from preview nav/breadcrumb (except source/credit external links target=_blank)"
+    },
+    {
+      "id": 12,
+      "name": "sitemap_unique_new_urls",
+      "rule": "48 new URLs appended once to baseline sitemap; baseline count preserved (2456 -> 2504); no duplicate loc; sitemap in preview mirrors production URL plan"
+    },
+    {
+      "id": 13,
+      "name": "robots_and_x_robots_tag_preview_production_isolation",
+      "rule": "preview server sends X-Robots-Tag: noindex, nofollow, noarchive on every HTML response; preview robots.txt Disallow /; production-intent HTML meta robots remains index,follow,max-image-preview:large; production site must not inherit preview noindex; formal live pages remain index,follow"
+    },
+    {
+      "id": 14,
+      "name": "mobile_reading_and_page_performance",
+      "rule": "no horizontal overflow at 390/360; viewport meta; hero loaded; doc transfer/load metrics recorded; images not upscaled >1.15"
+    },
+    {
+      "id": 15,
+      "name": "multilingual_completeness_and_no_language_contamination",
+      "rule": "each language page has html lang/dir, localized aria labels (132 fixed), localized UI strings, no English aria-label leaked; body/lead/h1/meta in target language per frozen JSON; ar RTL, th breaks"
+    },
+    {
+      "id": 16,
+      "name": "body_and_key_information_in_initial_html",
+      "rule": "all body sections, tables, facts, sources, related links present in raw HTML without JS execution; JS only enhances language select and card click"
+    }
+  ],
+  "status_vocabulary": {
+    "preview_technical_seo": "PASS/FAIL measured on local preview HTTP",
+    "production_technical_seo": "NOT_RUN/NOT_VERIFIED unless formally deployed & separately approved; never claim from preview",
+    "google_actual_indexing": "NOT_VERIFIED (GSC paused; no indexing claim)",
+    "google_ranking": "NOT_VERIFIED (no ranking claim)"
+  },
+  "forbidden_claims": [
+    "已收录",
+    "已索引",
+    "保证排名",
+    "Google actual indexing confirmed",
+    "GSC恢复"
+  ]
+}

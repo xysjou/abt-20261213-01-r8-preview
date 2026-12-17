@@ -1,0 +1,807 @@
+{
+  "version": "1.0",
+  "name": "ABT_LAYOUT_LOCK_V1",
+  "locked_at": "2026-12-17T06:23:12Z",
+  "scope": "ABT-20261213-01 R8-P1 isolated preview permanent layout lock. Any change requires Owner written approval and new preview.",
+  "project": {
+    "formal_site": "https://autobridgetrade.top/",
+    "source_repo": "https://github.com/xysjou/qiche-xin-wangzhan",
+    "source_commit": "2ae5690987306d19bb28839bc10a1e3450a5cc3d",
+    "content_repo": "https://github.com/xysjou/autobridgetrade-content-lab",
+    "content_commit": "9f622c5f0d457a91724fabe889f54e512b1f9da4",
+    "batch_id": "ABT-20261213-01",
+    "evidence_round": "R8-P1",
+    "evidence_zip_sha256": "621f17d91e4651f8e167b25573466600924b05de67a2554bf2852e16ec65cc66",
+    "ready_sha256": "9b07d6c39503a15dcb2fc768d374fdd3ac30e215cb2f1d357cd649b962840ce4",
+    "freeze_sha256": "029749cb21038b4d656fa12414fd72f36310ab55d8b18ce3e39c12cb1494f908"
+  },
+  "shared_assets": {
+    "assets/styles.css": {
+      "sha256": "a4a1ecf1ccfc5caab09fc002b7ba5ff1d3ca4274a253dbae222e5c867724b52c",
+      "bytes": 41432,
+      "live_sha256": "a4a1ecf1ccfc5caab09fc002b7ba5ff1d3ca4274a253dbae222e5c867724b52c",
+      "live_bytes": 41432,
+      "status": "FETCHED",
+      "live_matches_fixed_source": true
+    },
+    "assets/newsite.js": {
+      "sha256": "e52cd93cb179cadcf88f104ed24f41aeda45b47bc954eabeeb6101b56d47098e",
+      "bytes": 3231,
+      "live_sha256": "e52cd93cb179cadcf88f104ed24f41aeda45b47bc954eabeeb6101b56d47098e",
+      "live_bytes": 3231,
+      "status": "FETCHED",
+      "live_matches_fixed_source": true
+    },
+    "assets/favicon.svg": {
+      "sha256": "22b3188129c975fc8711cbb4f01089fc4b96481211563d71c0003ae314a23212",
+      "bytes": 420,
+      "live_sha256": "22b3188129c975fc8711cbb4f01089fc4b96481211563d71c0003ae314a23212",
+      "live_bytes": 420,
+      "status": "FETCHED",
+      "live_matches_fixed_source": true
+    }
+  },
+  "templates": {
+    "vehicle": {
+      "template_id": "formal_vehicle_mg_hs_en_family",
+      "page_type": "featured_vehicle",
+      "reference_url": "https://autobridgetrade.top/en/vehicles/mg-hs-phev-euro-ncap-variant-coverage-2026.html",
+      "reference_url_template": "https://autobridgetrade.top/{lang}/vehicles/mg-hs-phev-euro-ncap-variant-coverage-2026.html",
+      "source_path_template": "public/{lang}/vehicles/mg-hs-phev-euro-ncap-variant-coverage-2026.html",
+      "source_commit": "2ae5690987306d19bb28839bc10a1e3450a5cc3d",
+      "files": {
+        "en": {
+          "sha256": "62ef6ed13a12210e58831f7a5637d37e6d7858eb85bc4e467cd4ec873f2f57b4",
+          "bytes": 14227,
+          "live_sha256": "62ef6ed13a12210e58831f7a5637d37e6d7858eb85bc4e467cd4ec873f2f57b4",
+          "live_bytes": 14227,
+          "status": "FETCHED",
+          "live_matches_fixed_source": true
+        },
+        "fr": {
+          "sha256": "e81a19d2d265b071131aa4a4c5959465f9e9db958b93f9012608ea224b85f4f9",
+          "bytes": 15142,
+          "live_sha256": "e81a19d2d265b071131aa4a4c5959465f9e9db958b93f9012608ea224b85f4f9",
+          "live_bytes": 15142,
+          "status": "FETCHED",
+          "live_matches_fixed_source": true
+        },
+        "de": {
+          "sha256": "1f770e9fd9202ab552c1ff5740d036a81393813c8dce14eb95ec106a3ae1f1ae",
+          "bytes": 14979,
+          "live_sha256": "1f770e9fd9202ab552c1ff5740d036a81393813c8dce14eb95ec106a3ae1f1ae",
+          "live_bytes": 14979,
+          "status": "FETCHED",
+          "live_matches_fixed_source": true
+        },
+        "es": {
+          "sha256": "b3b65b1ad28ba67aeb687e65e17f1f13e0198132fa7c8d1c4925206776a3cb1e",
+          "bytes": 15108,
+          "live_sha256": "b3b65b1ad28ba67aeb687e65e17f1f13e0198132fa7c8d1c4925206776a3cb1e",
+          "live_bytes": 15108,
+          "status": "FETCHED",
+          "live_matches_fixed_source": true
+        },
+        "pt-br": {
+          "sha256": "86bb8f44ff21d30bade3ece6b16276a592147e0410a05efa93153cd589b2e83a",
+          "bytes": 14758,
+          "live_sha256": "86bb8f44ff21d30bade3ece6b16276a592147e0410a05efa93153cd589b2e83a",
+          "live_bytes": 14758,
+          "status": "FETCHED",
+          "live_matches_fixed_source": true
+        },
+        "ja": {
+          "sha256": "4648ad80ab29c6dfcbb489c27133e3e548904419e2868bf8abf96cc37a4b4a41",
+          "bytes": 14629,
+          "live_sha256": "4648ad80ab29c6dfcbb489c27133e3e548904419e2868bf8abf96cc37a4b4a41",
+          "live_bytes": 14629,
+          "status": "FETCHED",
+          "live_matches_fixed_source": true
+        },
+        "ko": {
+          "sha256": "69e589aeecf50ec766495838e3b73415f1c9f8b45b83ad6ae7a49fd3707f4765",
+          "bytes": 14805,
+          "live_sha256": "69e589aeecf50ec766495838e3b73415f1c9f8b45b83ad6ae7a49fd3707f4765",
+          "live_bytes": 14805,
+          "status": "FETCHED",
+          "live_matches_fixed_source": true
+        },
+        "vi": {
+          "sha256": "1f3f65a3be12a431d03237d7233761ac82d65c112a8237d6460e618c13b29034",
+          "bytes": 15304,
+          "live_sha256": "1f3f65a3be12a431d03237d7233761ac82d65c112a8237d6460e618c13b29034",
+          "live_bytes": 15304,
+          "status": "FETCHED",
+          "live_matches_fixed_source": true
+        },
+        "th": {
+          "sha256": "d5bbf1bdaebf747ca186314486f41b663383f78cfb47e292946609c8c5e19277",
+          "bytes": 20797,
+          "live_sha256": "d5bbf1bdaebf747ca186314486f41b663383f78cfb47e292946609c8c5e19277",
+          "live_bytes": 20797,
+          "status": "FETCHED",
+          "live_matches_fixed_source": true
+        },
+        "id": {
+          "sha256": "326206751a4109de71ea96acf1e91c8d24404e6bcd5ecf74f0129765e36e2e39",
+          "bytes": 14177,
+          "live_sha256": "326206751a4109de71ea96acf1e91c8d24404e6bcd5ecf74f0129765e36e2e39",
+          "live_bytes": 14177,
+          "status": "FETCHED",
+          "live_matches_fixed_source": true
+        },
+        "ar": {
+          "sha256": "b2b0e02361915aadd8b95b588014045d62a3088447478382368c27b2b3cfa744",
+          "bytes": 18070,
+          "live_sha256": "b2b0e02361915aadd8b95b588014045d62a3088447478382368c27b2b3cfa744",
+          "live_bytes": 18070,
+          "status": "FETCHED",
+          "live_matches_fixed_source": true
+        },
+        "zh": {
+          "sha256": "e4492d43af17677e8644b4ad06402906786ec5e24bef90ff12c1dc95ce5ee453",
+          "bytes": 13525,
+          "live_sha256": "e4492d43af17677e8644b4ad06402906786ec5e24bef90ff12c1dc95ce5ee453",
+          "live_bytes": 13525,
+          "status": "FETCHED",
+          "live_matches_fixed_source": true
+        }
+      },
+      "required_script": "<script src=\"/assets/newsite.js\"></script>",
+      "required_stylesheet": "<link href=\"/assets/styles.css\" rel=\"stylesheet\"/>",
+      "fixed_dom_order": [
+        "header.site-header > a.brand + nav.main-nav + div.nav-actions(div.language-switch + a.button.small)",
+        "main.template-correction",
+        "nav.breadcrumbs",
+        "section.vehicle-detail-hero > div(p.eyebrow + h1 + p.lead) + figure.detail-media.image-supplement-media",
+        "aside.editorial-disclosure > p.editorial-ai-note",
+        "section.detail-layout > article.detail-main + aside.spec-panel(h2 + dl.spec-list)",
+        "article.detail-main order: body sections (table in .template-table; inline figure in .detail-media.image-supplement-media) + open-items + section sources(ul.check-list.source-list) + related-links",
+        "footer.site-footer",
+        "script[src='/assets/newsite.js']"
+      ],
+      "fixed_key_facts": {
+        "container": "aside.spec-panel",
+        "heading": "h2 from formal template per language",
+        "list": "dl.spec-list > div > dt + dd",
+        "row_shape": "dt=label; dd=value + span.spec-caveat(metadata + source links)",
+        "forbidden": [
+          "reader-fact cards",
+          "reader-facts-panel",
+          "internal fact_id/source_id in public text"
+        ]
+      },
+      "allowed_slots": [
+        "title",
+        "meta_description",
+        "h1",
+        "lead",
+        "hero image/alt/caption/credit/license/modification_disclosure",
+        "inline image/alt/caption/credit/license/modification_disclosure",
+        "body section h2/paragraphs/table/list",
+        "open_items",
+        "sources(name,publisher,url,retrieved_at display date)",
+        "related_links",
+        "key_facts rows",
+        "breadcrumb current title",
+        "12 language links href per slug + aria-current on current language",
+        "localized aria-label for Primary/Language switcher/Breadcrumb",
+        "Article/BreadcrumbList JSON-LD values",
+        "per-page table caption and figure modification disclosure"
+      ],
+      "immutable_design": [
+        "logo/nav/language switch/quote button markup and placement",
+        "page width/font family/font sizes/line height/padding/colors from assets/styles.css",
+        "breadcrumb/title/lead/media/body/spec-panel order",
+        "header sticky height/backdrop",
+        "desktop hero: left title+lead, right hero image; desktop detail: main left + 380px spec-panel right",
+        "mobile <=1080: hero/detail single column; hero figure precedes body; <=680 header static",
+        "footer layout",
+        "source cards: ul.check-list.source-list, white li, blue check, blue bold a, ink span, gap 8px, radius 8px, padding 12px",
+        "RTL mirror for ar (html dir=rtl, body.rtl, .rtl .check-list li padding/right check)"
+      ],
+      "responsive_breakpoints_px": [
+        1080,
+        680,
+        560
+      ],
+      "language_binding": {
+        "languages": [
+          "en",
+          "fr",
+          "de",
+          "es",
+          "pt-br",
+          "ja",
+          "ko",
+          "vi",
+          "th",
+          "id",
+          "ar",
+          "zh"
+        ],
+        "html_lang": {
+          "pt-br": "pt-BR"
+        },
+        "dir": {
+          "ar": "rtl",
+          "default": "ltr"
+        },
+        "slug_constant_across_languages": true
+      },
+      "template_sha256_by_language": {
+        "en": "62ef6ed13a12210e58831f7a5637d37e6d7858eb85bc4e467cd4ec873f2f57b4",
+        "fr": "e81a19d2d265b071131aa4a4c5959465f9e9db958b93f9012608ea224b85f4f9",
+        "de": "1f770e9fd9202ab552c1ff5740d036a81393813c8dce14eb95ec106a3ae1f1ae",
+        "es": "b3b65b1ad28ba67aeb687e65e17f1f13e0198132fa7c8d1c4925206776a3cb1e",
+        "pt-br": "86bb8f44ff21d30bade3ece6b16276a592147e0410a05efa93153cd589b2e83a",
+        "ja": "4648ad80ab29c6dfcbb489c27133e3e548904419e2868bf8abf96cc37a4b4a41",
+        "ko": "69e589aeecf50ec766495838e3b73415f1c9f8b45b83ad6ae7a49fd3707f4765",
+        "vi": "1f3f65a3be12a431d03237d7233761ac82d65c112a8237d6460e618c13b29034",
+        "th": "d5bbf1bdaebf747ca186314486f41b663383f78cfb47e292946609c8c5e19277",
+        "id": "326206751a4109de71ea96acf1e91c8d24404e6bcd5ecf74f0129765e36e2e39",
+        "ar": "b2b0e02361915aadd8b95b588014045d62a3088447478382368c27b2b3cfa744",
+        "zh": "e4492d43af17677e8644b4ad06402906786ec5e24bef90ff12c1dc95ce5ee453"
+      }
+    },
+    "guide": {
+      "template_id": "formal_guide_kenya_en_family",
+      "page_type": "buyer_guide",
+      "reference_url": "https://autobridgetrade.top/en/guides/kenya-used-vehicle-import-pvoc-age-rhd-check.html",
+      "reference_url_template": "https://autobridgetrade.top/{lang}/guides/kenya-used-vehicle-import-pvoc-age-rhd-check.html",
+      "source_path_template": "public/{lang}/guides/kenya-used-vehicle-import-pvoc-age-rhd-check.html",
+      "source_commit": "2ae5690987306d19bb28839bc10a1e3450a5cc3d",
+      "header_source": "vehicle template of the same language (canonical formal navigation; guide template's legacy header with absolute brand link and 2-link en nav is not used for generated header)",
+      "footer_source": "guide template of the same language",
+      "files": {
+        "en": {
+          "sha256": "ce4abd084d18ec29d07d00e1f1bc347a5d56f7e33f51b0dd8cddcba71b67bb08",
+          "bytes": 39356,
+          "live_sha256": "ce4abd084d18ec29d07d00e1f1bc347a5d56f7e33f51b0dd8cddcba71b67bb08",
+          "live_bytes": 39356,
+          "status": "FETCHED",
+          "live_matches_fixed_source": true
+        },
+        "fr": {
+          "sha256": "1a5bbe2884f163523bb83983164ba586b4f7d6dc5d9add20c886816b887e597d",
+          "bytes": 43021,
+          "live_sha256": "1a5bbe2884f163523bb83983164ba586b4f7d6dc5d9add20c886816b887e597d",
+          "live_bytes": 43021,
+          "status": "FETCHED",
+          "live_matches_fixed_source": true
+        },
+        "de": {
+          "sha256": "d000ca97af1d20afd79ddbb863ee9d056ee61ac17f764af9474815b6c2794839",
+          "bytes": 41066,
+          "live_sha256": "d000ca97af1d20afd79ddbb863ee9d056ee61ac17f764af9474815b6c2794839",
+          "live_bytes": 41066,
+          "status": "FETCHED",
+          "live_matches_fixed_source": true
+        },
+        "es": {
+          "sha256": "f7550097cd10d5dadcd0361c5cba925da7569a8a09b9cb0dc080f176bb31ed67",
+          "bytes": 42556,
+          "live_sha256": "f7550097cd10d5dadcd0361c5cba925da7569a8a09b9cb0dc080f176bb31ed67",
+          "live_bytes": 42556,
+          "status": "FETCHED",
+          "live_matches_fixed_source": true
+        },
+        "pt-br": {
+          "sha256": "0592f13088bde131d027e5a241e611c4a567a276cbc34ec607fe3c4ec3374684",
+          "bytes": 41854,
+          "live_sha256": "0592f13088bde131d027e5a241e611c4a567a276cbc34ec607fe3c4ec3374684",
+          "live_bytes": 41854,
+          "status": "FETCHED",
+          "live_matches_fixed_source": true
+        },
+        "ja": {
+          "sha256": "9cb52187e1661101052e44f78af62bb4aa10102445f2f248989a1b2a80e6008d",
+          "bytes": 38655,
+          "live_sha256": "9cb52187e1661101052e44f78af62bb4aa10102445f2f248989a1b2a80e6008d",
+          "live_bytes": 38655,
+          "status": "FETCHED",
+          "live_matches_fixed_source": true
+        },
+        "ko": {
+          "sha256": "ac3af0469e3f7071970f77f78620ea013c8df25ea7849a6e2ae4cf7e93df364c",
+          "bytes": 37547,
+          "live_sha256": "ac3af0469e3f7071970f77f78620ea013c8df25ea7849a6e2ae4cf7e93df364c",
+          "live_bytes": 37547,
+          "status": "FETCHED",
+          "live_matches_fixed_source": true
+        },
+        "vi": {
+          "sha256": "853bc02be775f6b705956bf599d2cdc76fefff6adc4b7c15b7e41f0570f66a80",
+          "bytes": 41830,
+          "live_sha256": "853bc02be775f6b705956bf599d2cdc76fefff6adc4b7c15b7e41f0570f66a80",
+          "live_bytes": 41830,
+          "status": "FETCHED",
+          "live_matches_fixed_source": true
+        },
+        "th": {
+          "sha256": "7eb1a0a5d603b111d87a7d768ad72cbaeee8dbc70431ca83a18c9ddb868026dd",
+          "bytes": 63559,
+          "live_sha256": "7eb1a0a5d603b111d87a7d768ad72cbaeee8dbc70431ca83a18c9ddb868026dd",
+          "live_bytes": 63559,
+          "status": "FETCHED",
+          "live_matches_fixed_source": true
+        },
+        "id": {
+          "sha256": "10172642b08cbdabb5ec7a7ea17e34d9e1c8af9c298b4cc0d115bf3eac9dfa69",
+          "bytes": 38370,
+          "live_sha256": "10172642b08cbdabb5ec7a7ea17e34d9e1c8af9c298b4cc0d115bf3eac9dfa69",
+          "live_bytes": 38370,
+          "status": "FETCHED",
+          "live_matches_fixed_source": true
+        },
+        "ar": {
+          "sha256": "dc85649b8a33c5277bed5d43c35260735e78bc17d72b0f74b46c687b7bbbed1f",
+          "bytes": 48082,
+          "live_sha256": "dc85649b8a33c5277bed5d43c35260735e78bc17d72b0f74b46c687b7bbbed1f",
+          "live_bytes": 48082,
+          "status": "FETCHED",
+          "live_matches_fixed_source": true
+        },
+        "zh": {
+          "sha256": "bca8f0ff771393753120dbbf13b03474c5e4a1e3b00981000f9dfbeefb23bcba",
+          "bytes": 33207,
+          "live_sha256": "bca8f0ff771393753120dbbf13b03474c5e4a1e3b00981000f9dfbeefb23bcba",
+          "live_bytes": 33207,
+          "status": "FETCHED",
+          "live_matches_fixed_source": true
+        }
+      },
+      "required_script": "<script src=\"/assets/newsite.js\"></script>",
+      "required_stylesheet": "<link href=\"/assets/styles.css\" rel=\"stylesheet\"/>",
+      "fixed_dom_order": [
+        "header.site-header > a.brand + nav.main-nav + div.nav-actions(div.language-switch + a.button.small)",
+        "main.article-page > article.article",
+        "p.kicker + h1 + p.byline",
+        "div.article-body > p.lead",
+        "aside.guide-key-facts(aria-label + h2 + div.key-facts-table-wrap > div.template-table > table[7 columns])",
+        "figure.lead-image",
+        "body sections (table in .template-table; inline figure in .article-figure)",
+        "open-items + section sources(ul.check-list.source-list) + related-links",
+        "footer.site-footer",
+        "script[src='/assets/newsite.js']"
+      ],
+      "fixed_key_facts": {
+        "container": "aside.guide-key-facts",
+        "table_headers_source": "formal guide template thead per language (7 columns: Label, Value, Unit, Market, Model year, Variant, Source localized)",
+        "row_shape": "7 td cells; Source cell uses real source links, never internal fact_id/source_id",
+        "forbidden": [
+          "reader-fact cards",
+          "reader-facts-panel",
+          "internal fact_id/source_id in public text"
+        ]
+      },
+      "allowed_slots": [
+        "title",
+        "meta_description",
+        "h1",
+        "lead",
+        "hero image/alt/caption/credit/license/modification_disclosure",
+        "inline image/alt/caption/credit/license/modification_disclosure",
+        "body section h2/paragraphs/table/list",
+        "open_items",
+        "sources(name,publisher,url,retrieved_at display date)",
+        "related_links",
+        "key_facts rows",
+        "breadcrumb current title",
+        "12 language links href per slug + aria-current on current language",
+        "localized aria-label for Primary/Language switcher/Breadcrumb",
+        "Article/BreadcrumbList JSON-LD values",
+        "per-page table caption and figure modification disclosure"
+      ],
+      "immutable_design": [
+        "logo/nav/language switch/quote button markup and placement",
+        "article-page white background, article max-width 900px/820px content, body 18px/1.75",
+        "p.kicker + h1 + p.byline + article-body order",
+        "guide-key-facts box: padding 22px, border 1px var(--line), radius 8px, white, table font 15px, wrap overflow-x auto",
+        "lead-image then body sections; inline figures .article-figure",
+        "source cards same fixed structure as vehicle",
+        "footer layout",
+        "RTL mirror for ar"
+      ],
+      "responsive_breakpoints_px": [
+        1080,
+        680,
+        560
+      ],
+      "language_binding": {
+        "languages": [
+          "en",
+          "fr",
+          "de",
+          "es",
+          "pt-br",
+          "ja",
+          "ko",
+          "vi",
+          "th",
+          "id",
+          "ar",
+          "zh"
+        ],
+        "html_lang": {
+          "pt-br": "pt-BR"
+        },
+        "dir": {
+          "ar": "rtl",
+          "default": "ltr"
+        },
+        "slug_constant_across_languages": true
+      },
+      "template_sha256_by_language": {
+        "en": "ce4abd084d18ec29d07d00e1f1bc347a5d56f7e33f51b0dd8cddcba71b67bb08",
+        "fr": "1a5bbe2884f163523bb83983164ba586b4f7d6dc5d9add20c886816b887e597d",
+        "de": "d000ca97af1d20afd79ddbb863ee9d056ee61ac17f764af9474815b6c2794839",
+        "es": "f7550097cd10d5dadcd0361c5cba925da7569a8a09b9cb0dc080f176bb31ed67",
+        "pt-br": "0592f13088bde131d027e5a241e611c4a567a276cbc34ec607fe3c4ec3374684",
+        "ja": "9cb52187e1661101052e44f78af62bb4aa10102445f2f248989a1b2a80e6008d",
+        "ko": "ac3af0469e3f7071970f77f78620ea013c8df25ea7849a6e2ae4cf7e93df364c",
+        "vi": "853bc02be775f6b705956bf599d2cdc76fefff6adc4b7c15b7e41f0570f66a80",
+        "th": "7eb1a0a5d603b111d87a7d768ad72cbaeee8dbc70431ca83a18c9ddb868026dd",
+        "id": "10172642b08cbdabb5ec7a7ea17e34d9e1c8af9c298b4cc0d115bf3eac9dfa69",
+        "ar": "dc85649b8a33c5277bed5d43c35260735e78bc17d72b0f74b46c687b7bbbed1f",
+        "zh": "bca8f0ff771393753120dbbf13b03474c5e4a1e3b00981000f9dfbeefb23bcba"
+      }
+    }
+  },
+  "source_area": {
+    "reference_url": "https://autobridgetrade.top/en/vehicles/byd-seal-global-search-2026.html",
+    "source_path": "public/en/vehicles/byd-seal-global-search-2026.html",
+    "source_sha256": "8c1740681f918a993130026372916864cab7199fd5b1db5a5c5f04722b060954",
+    "live_url_sha256": "8c1740681f918a993130026372916864cab7199fd5b1db5a5c5f04722b060954",
+    "live_matches_fixed_source": true,
+    "by_language_files": {
+      "en": {
+        "sha256": "8c1740681f918a993130026372916864cab7199fd5b1db5a5c5f04722b060954",
+        "bytes": 19540,
+        "live_sha256": "8c1740681f918a993130026372916864cab7199fd5b1db5a5c5f04722b060954",
+        "live_bytes": 19540,
+        "status": "FETCHED",
+        "live_matches_fixed_source": true
+      },
+      "fr": {
+        "sha256": "d0743ce7839f8f07df8895e7231f5a8a8cd94b63bcbccc20d79fd2598267918d",
+        "bytes": 16822,
+        "live_sha256": "d0743ce7839f8f07df8895e7231f5a8a8cd94b63bcbccc20d79fd2598267918d",
+        "live_bytes": 16822,
+        "status": "FETCHED",
+        "live_matches_fixed_source": true
+      },
+      "de": {
+        "sha256": "6eb7d887311a9c85911679e9603a8b029ad05bcd4401f31d1db90e09332b2454",
+        "bytes": 16050,
+        "live_sha256": "6eb7d887311a9c85911679e9603a8b029ad05bcd4401f31d1db90e09332b2454",
+        "live_bytes": 16050,
+        "status": "FETCHED",
+        "live_matches_fixed_source": true
+      },
+      "es": {
+        "status": "MISSING_IN_FIXED_SOURCE",
+        "sha256": null,
+        "bytes": null,
+        "live_sha256": null,
+        "live_matches_fixed_source": null
+      },
+      "pt-br": {
+        "sha256": "588724418c75076ef00d71e392d69f0f15abebf9c56917bfd0b2269d357783dc",
+        "bytes": 15908,
+        "live_sha256": "588724418c75076ef00d71e392d69f0f15abebf9c56917bfd0b2269d357783dc",
+        "live_bytes": 15908,
+        "status": "FETCHED",
+        "live_matches_fixed_source": true
+      },
+      "ja": {
+        "sha256": "8816740e140aa6535afa915dce64e0ef1ed3e4fbaa04222f3f74519d87e73809",
+        "bytes": 16353,
+        "live_sha256": "8816740e140aa6535afa915dce64e0ef1ed3e4fbaa04222f3f74519d87e73809",
+        "live_bytes": 16353,
+        "status": "FETCHED",
+        "live_matches_fixed_source": true
+      },
+      "ko": {
+        "sha256": "b06fd2857927559cf186c0b5377bee5d2ab632b7fa87543fef0db14777d26e53",
+        "bytes": 16165,
+        "live_sha256": "b06fd2857927559cf186c0b5377bee5d2ab632b7fa87543fef0db14777d26e53",
+        "live_bytes": 16165,
+        "status": "FETCHED",
+        "live_matches_fixed_source": true
+      },
+      "vi": {
+        "sha256": "635242e4b429998f6aa797509ab1291041bece021fecd0aacf518f59f410dcd4",
+        "bytes": 17471,
+        "live_sha256": "635242e4b429998f6aa797509ab1291041bece021fecd0aacf518f59f410dcd4",
+        "live_bytes": 17471,
+        "status": "FETCHED",
+        "live_matches_fixed_source": true
+      },
+      "th": {
+        "sha256": "3093638a80497df6106eb6c382eb8aaed9f3678aa497ff8e66982d8efe93fdf7",
+        "bytes": 24167,
+        "live_sha256": "3093638a80497df6106eb6c382eb8aaed9f3678aa497ff8e66982d8efe93fdf7",
+        "live_bytes": 24167,
+        "status": "FETCHED",
+        "live_matches_fixed_source": true
+      },
+      "id": {
+        "sha256": "5a283d3f94428082673dce3af9a34a431bdeb957773450c0959d622f62fbd991",
+        "bytes": 15776,
+        "live_sha256": "5a283d3f94428082673dce3af9a34a431bdeb957773450c0959d622f62fbd991",
+        "live_bytes": 15776,
+        "status": "FETCHED",
+        "live_matches_fixed_source": true
+      },
+      "ar": {
+        "sha256": "24d5f60faf21bbbe7c46580b00dc1e879f8d93b7af1464fb645be0f7192fddc3",
+        "bytes": 18815,
+        "live_sha256": "24d5f60faf21bbbe7c46580b00dc1e879f8d93b7af1464fb645be0f7192fddc3",
+        "live_bytes": 18815,
+        "status": "FETCHED",
+        "live_matches_fixed_source": true
+      },
+      "zh": {
+        "sha256": "d488a8a2de8a4157a255b632b4368cb2e7aa9054314a4058e9cdb76a675a3d00",
+        "bytes": 16625,
+        "live_sha256": "d488a8a2de8a4157a255b632b4368cb2e7aa9054314a4058e9cdb76a675a3d00",
+        "live_bytes": 16625,
+        "status": "FETCHED",
+        "live_matches_fixed_source": true
+      }
+    },
+    "fixed_dom": "section > h2 + ul.check-list.source-list > li > a[href] + ' ' + span + time[datetime]",
+    "display_format": "SOURCE_TITLE + normal space + PUBLISHER + ' · ' + YYYY-MM-DD",
+    "full_retrieved_at_location": [
+      "time[datetime]",
+      "BUILD_AUDIT.source_mappings.retrieved_at"
+    ],
+    "used_for_location": [
+      "BUILD_AUDIT.source_mappings.used_for",
+      "USED_FOR_PUBLIC_SURFACE_REVIEW.json (AI5 confirmation register)"
+    ],
+    "required_css_source": "assets/styles.css",
+    "required_css_classes": [
+      "check-list",
+      "source-list"
+    ],
+    "required_li_children": [
+      "a[href]",
+      "span",
+      "time[datetime]"
+    ],
+    "forbidden": [
+      "ol.source-list",
+      "numeric ordered list",
+      "visible full ISO timestamp",
+      "visible source-retrieved label",
+      "visible used_for / internal audit process inside source card",
+      "visible source_id / fact_id / batch id / editorial notes",
+      "text concatenation between title and publisher"
+    ],
+    "css_expectations": {
+      "ul_display": "grid",
+      "ul_gap": "8px",
+      "ul_padding": "12px",
+      "ul_border_radius": "8px",
+      "ul_background": "#fbfbfd",
+      "li_background": "#ffffff",
+      "li_border_radius": "8px",
+      "li_padding_ltr": "12px 12px 12px 42px",
+      "check_color": "var(--mint-dark)",
+      "check_content": "✓",
+      "link_color": "var(--mint-dark)",
+      "link_font_weight": 900,
+      "span_color": "var(--ink)",
+      "rtl_mirror": ".rtl .check-list li padding:12px 42px 12px 12px; ::before right:14px; left:auto"
+    }
+  },
+  "home_and_sections": {
+    "reference_urls": {
+      "home": "https://autobridgetrade.top/",
+      "vehicles": "https://autobridgetrade.top/en/vehicles/",
+      "guides": "https://autobridgetrade.top/en/guides/"
+    },
+    "source_paths": {
+      "homes": {
+        "en": "index.html",
+        "fr": "fr/index.html",
+        "de": "de/index.html",
+        "es": "es/index.html",
+        "pt-br": "pt-br/index.html",
+        "ja": "ja/index.html",
+        "ko": "ko/index.html",
+        "vi": "vi/index.html",
+        "th": "th/index.html",
+        "id": "id/index.html",
+        "ar": "ar/index.html",
+        "zh": "zh/index.html"
+      },
+      "sections": [
+        "en/vehicles/index.html",
+        "en/guides/index.html"
+      ]
+    },
+    "home_files": {
+      "index.html": {
+        "lang": "en",
+        "sha256": "e576fe2158c015b11a2567922aeb2ca59f9a4f86ac309042572ad62d0e9091d6",
+        "bytes": 44935,
+        "live_sha256": "e576fe2158c015b11a2567922aeb2ca59f9a4f86ac309042572ad62d0e9091d6",
+        "live_bytes": 44935,
+        "status": "FETCHED",
+        "live_matches_fixed_source": true
+      },
+      "fr/index.html": {
+        "lang": "fr",
+        "sha256": "4f28bbd51363602832d2b51011d0168d341f7d3970dfa94ff02899fa8e974381",
+        "bytes": 39946,
+        "live_sha256": "4f28bbd51363602832d2b51011d0168d341f7d3970dfa94ff02899fa8e974381",
+        "live_bytes": 39946,
+        "status": "FETCHED",
+        "live_matches_fixed_source": true
+      },
+      "de/index.html": {
+        "lang": "de",
+        "sha256": "6c47da32e02aa583a3bac60d1ee43604cbd86c124bcf0fc4e2b8eedd8fba9f09",
+        "bytes": 38555,
+        "live_sha256": "6c47da32e02aa583a3bac60d1ee43604cbd86c124bcf0fc4e2b8eedd8fba9f09",
+        "live_bytes": 38555,
+        "status": "FETCHED",
+        "live_matches_fixed_source": true
+      },
+      "es/index.html": {
+        "lang": "es",
+        "sha256": "e05e9059edc32bedc768193b0bfded159085bff4e17338b0740b4bab3a2a41c4",
+        "bytes": 39506,
+        "live_sha256": "e05e9059edc32bedc768193b0bfded159085bff4e17338b0740b4bab3a2a41c4",
+        "live_bytes": 39506,
+        "status": "FETCHED",
+        "live_matches_fixed_source": true
+      },
+      "pt-br/index.html": {
+        "lang": "pt-br",
+        "sha256": "5ef668164dc32af8b5a264ebc4e2d02b4c40544597c29b765cf73875a0dd2aaa",
+        "bytes": 39842,
+        "live_sha256": "5ef668164dc32af8b5a264ebc4e2d02b4c40544597c29b765cf73875a0dd2aaa",
+        "live_bytes": 39842,
+        "status": "FETCHED",
+        "live_matches_fixed_source": true
+      },
+      "ja/index.html": {
+        "lang": "ja",
+        "sha256": "0f9a311ba8994bd56a55e13c71b0ce0aafdf8553c4c24c7167e74337b39965ac",
+        "bytes": 39986,
+        "live_sha256": "0f9a311ba8994bd56a55e13c71b0ce0aafdf8553c4c24c7167e74337b39965ac",
+        "live_bytes": 39986,
+        "status": "FETCHED",
+        "live_matches_fixed_source": true
+      },
+      "ko/index.html": {
+        "lang": "ko",
+        "sha256": "01c0b49b67764995b8949a6861f117e9d380ed0dec09c9b216a7be5f6f0d73f6",
+        "bytes": 36501,
+        "live_sha256": "01c0b49b67764995b8949a6861f117e9d380ed0dec09c9b216a7be5f6f0d73f6",
+        "live_bytes": 36501,
+        "status": "FETCHED",
+        "live_matches_fixed_source": true
+      },
+      "vi/index.html": {
+        "lang": "vi",
+        "sha256": "4b8a882e467a5a7a37bd6a061a6c5e6bd57b96b661bc080f6d9ae1d21719c105",
+        "bytes": 42420,
+        "live_sha256": "4b8a882e467a5a7a37bd6a061a6c5e6bd57b96b661bc080f6d9ae1d21719c105",
+        "live_bytes": 42420,
+        "status": "FETCHED",
+        "live_matches_fixed_source": true
+      },
+      "th/index.html": {
+        "lang": "th",
+        "sha256": "d60b015f11fedf78af21e30afcaa4a41103e5415649c9441f6425115e01819c9",
+        "bytes": 58417,
+        "live_sha256": "d60b015f11fedf78af21e30afcaa4a41103e5415649c9441f6425115e01819c9",
+        "live_bytes": 58417,
+        "status": "FETCHED",
+        "live_matches_fixed_source": true
+      },
+      "id/index.html": {
+        "lang": "id",
+        "sha256": "669105dc2c1ce0afd9471110baac11dabdd099351cc9521d5759ec51d3e6dd1c",
+        "bytes": 38218,
+        "live_sha256": "669105dc2c1ce0afd9471110baac11dabdd099351cc9521d5759ec51d3e6dd1c",
+        "live_bytes": 38218,
+        "status": "FETCHED",
+        "live_matches_fixed_source": true
+      },
+      "ar/index.html": {
+        "lang": "ar",
+        "sha256": "300f32ee91dc10c463ba30e559cd2b3626758fe69d9abda9aa8b28198f51b9bf",
+        "bytes": 43261,
+        "live_sha256": "300f32ee91dc10c463ba30e559cd2b3626758fe69d9abda9aa8b28198f51b9bf",
+        "live_bytes": 43261,
+        "status": "FETCHED",
+        "live_matches_fixed_source": true
+      },
+      "zh/index.html": {
+        "lang": "zh",
+        "sha256": "bbedcc5812a65c4d1b4d9898cf426fbfb0428e220523c734c7e1349a9a471f5b",
+        "bytes": 37372,
+        "live_sha256": "bbedcc5812a65c4d1b4d9898cf426fbfb0428e220523c734c7e1349a9a471f5b",
+        "live_bytes": 37372,
+        "status": "FETCHED",
+        "live_matches_fixed_source": true
+      }
+    },
+    "section_files": {
+      "en/vehicles/index.html": {
+        "sha256": "4e5dda650533d02e2b22037c14dee5147a2f532f6c988e9f42ccf9d08456ddfa",
+        "bytes": 129900,
+        "live_sha256": "4e5dda650533d02e2b22037c14dee5147a2f532f6c988e9f42ccf9d08456ddfa",
+        "live_bytes": 129900,
+        "status": "FETCHED",
+        "live_matches_fixed_source": true
+      },
+      "en/guides/index.html": {
+        "sha256": "5e9dd60f48ee49eb85758b463df8f82c807f8ceea42d0043904e09f59a9f940a",
+        "bytes": 98194,
+        "live_sha256": "5e9dd60f48ee49eb85758b463df8f82c807f8ceea42d0043904e09f59a9f940a",
+        "live_bytes": 98194,
+        "status": "FETCHED",
+        "live_matches_fixed_source": true
+      }
+    },
+    "fixed_card_shapes": {
+      "vehicle_card": "<article class=\"vehicle-card\" data-vehicle-card=\"\"><a class=\"vehicle-visual\" href=\"...\"><img .../></a><div class=\"vehicle-card-body\"><p class=\"meta\">Vehicles · Buyer guide</p><h3><a href=\"...\">TITLE</a></h3><p>CARD_TEXT</p><a class=\"text-link\" href=\"...\">View details</a></div></article>",
+      "guide_card": "<article class=\"guide-card is-clickable\" data-card-link=\"...\" tabindex=\"0\"><p class=\"meta\">Guides</p><h3><a href=\"...\">TITLE</a></h3><figure class=\"guide-card-image\"><img .../></figure><p>CARD_TEXT</p><a class=\"text-link\" href=\"...\">View details</a></article>",
+      "home_entry_thumb": "<li class=\"home-entry-thumb\"><a href=\"/{lang}/{slug}\"><img .../><span>TITLE</span></a></li>"
+    },
+    "forbidden_new_markers": [
+      "data-abt-task on newly inserted cards",
+      "data-card-kind",
+      "batch id anywhere in public HTML"
+    ]
+  },
+  "block_rules": [
+    "source git HEAD != lock.source_commit -> BLOCK",
+    "any template/shared asset SHA-256 != lock -> BLOCK before generating",
+    "newsite.js missing/duplicated in template or output -> BLOCK",
+    "header/nav/language-switch/quote button/footer/breadcrumb/hero/key-facts/source structure mismatch -> BLOCK",
+    "styles.css tokens or fixed rules drift -> BLOCK",
+    "source item count != frozen page sources count (516 total) -> BLOCK",
+    "source DOM not a+span+time or ol.source-list or visible ISO timestamp -> BLOCK",
+    "title/publisher concatenation without whitespace -> BLOCK",
+    "internal fact_id/source_id/batch id/audit notes in public HTML -> BLOCK",
+    "image modification disclosures != 96 or table captions != 36 -> BLOCK",
+    "homepage/section existing data-abt-task count changed or new batch marker -> BLOCK",
+    "language options != 12 / current selected wrong / switch target wrong article -> BLOCK",
+    "body/fact condition loss vs frozen JSON -> BLOCK"
+  ],
+  "css_fingerprints": {
+    "tokens": {
+      "--mint": true,
+      "--mint-dark": true,
+      "--line": true,
+      "--ink": true,
+      "--muted": true
+    },
+    "rules_present": {
+      "check_list_before": true,
+      "check_list_rtl": true,
+      "source_list_grid": true,
+      "source_list_link_blue_bold": true,
+      "language_switch_is_wheel_hides_anchors": true,
+      "language_wheel_select": true,
+      "vehicle_hero_grid": true,
+      "detail_layout_380": true,
+      "breakpoints_1080_680": true
+    }
+  },
+  "newsite_js_required_tokens": [
+    "language-switch",
+    "is-wheel",
+    "createElement('select')",
+    "location.assign(select.value)",
+    "a.getAttribute('aria-current')"
+  ]
+}

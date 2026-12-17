@@ -1,0 +1,128 @@
+{
+  "version": "1.0",
+  "name": "ABT_VISUAL_REGRESSION_V1",
+  "generated_at": "2026-12-17T06:23:12Z",
+  "viewports": [
+    {
+      "name": "desktop",
+      "width": 1440,
+      "height": 900,
+      "mobile": false
+    },
+    {
+      "name": "tablet",
+      "width": 768,
+      "height": 1024,
+      "mobile": false
+    },
+    {
+      "name": "mobile390",
+      "width": 390,
+      "height": 844,
+      "mobile": true
+    },
+    {
+      "name": "mobile360",
+      "width": 360,
+      "height": 800,
+      "mobile": true
+    }
+  ],
+  "coverage": {
+    "detail_pages": 48,
+    "homes": 12,
+    "section_indexes": 2,
+    "portal": 1,
+    "detail_languages": [
+      "en",
+      "fr",
+      "de",
+      "es",
+      "pt-br",
+      "ja",
+      "ko",
+      "vi",
+      "th",
+      "id",
+      "ar",
+      "zh"
+    ],
+    "articles": [
+      "FV-02",
+      "FV-04",
+      "BG-01",
+      "BG-03"
+    ],
+    "screenshots_required": [
+      "48 detail desktop 1440 + mobile 390 (at least)",
+      "12 homes desktop 1440 + mobile 390",
+      "2 section indexes desktop 1440",
+      "selected tablet 768 + mobile 360 for en/ar/th/zh guides and vehicles",
+      "reference vs preview comparisons: original nav vs revised nav; BYD sources vs revised sources; MG HS template vs batch vehicle page",
+      "ar RTL 1440/390/360",
+      "thai line-break 390/360",
+      "wide table scroll left/right at 360 for en/ar/th",
+      "language dropdown real interaction: closed/open/selected/changed target page"
+    ]
+  },
+  "checks_per_page_viewport": {
+    "page_overflow_px_max": 1,
+    "h1_present_and_inside_viewport": true,
+    "hero_image_loaded_natural_width_gt0": true,
+    "hero_inside_viewport": true,
+    "hero_display_ratio_max": 1.15,
+    "figures_count": 2,
+    "figure_caption_and_modification_disclosure_present": true,
+    "tables_caption_present": true,
+    "tables_overflow_x_auto_or_scroll": true,
+    "tables_scrollable_at_360_390": true,
+    "source_cards_count_equals_frozen_sources": true,
+    "source_list_is_ul_check_list_source_list": true,
+    "source_li_white_bg_radius8_padding12_left42": true,
+    "source_li_before_check_blue": true,
+    "source_link_blue_bold": true,
+    "source_span_ink": true,
+    "source_title_publisher_has_space": true,
+    "source_visible_date_regex_yyyy_mm_dd_only": true,
+    "source_no_full_iso_visible": true,
+    "language_switch_is_wheel_true_with_js": true,
+    "visible_select_count": 1,
+    "select_options_count": 12,
+    "selected_option_is_current_language": true,
+    "switch_changes_to_same_article_in_target_language": true,
+    "no_horizontal_language_strip_scrollbar_with_js": true,
+    "quote_button_present_and_styled": true,
+    "keyboard_select_focusable": true,
+    "no_js_12_language_anchors_visible": true,
+    "rtl_ar_direction": "rtl",
+    "non_ar_direction": "ltr",
+    "mobile_hero_before_body": true,
+    "desktop_vehicle_hero_two_columns": true,
+    "desktop_detail_layout_main_plus_380_spec_panel": true,
+    "homepage_cards_clickable_and_count": 4,
+    "home_has_newsite_js": true,
+    "section_has_newsite_js": true
+  },
+  "negative_fixtures_required": [
+    "missing_newsite_js",
+    "language_selector_not_generated",
+    "wrong_current_language_selected",
+    "switch_to_wrong_article",
+    "sources_become_ordered_list",
+    "source_count_decreased",
+    "title_publisher_glued",
+    "visible_full_iso_timestamp",
+    "body_or_fact_condition_lost",
+    "image_modification_disclosure_lost",
+    "wrong_template_reference",
+    "old_batch_data_residue",
+    "internal_audit_field_leaked",
+    "image_path_alias_conflict",
+    "image_gate_match_alias_conflict",
+    "image_license_gate_not_pass",
+    "page_hash_mismatch",
+    "image_hash_mismatch",
+    "sitemap_duplicate_existing_url"
+  ],
+  "blocking": "任一失败项即停止生成/不得交付 PREVIEW_READY_FOR_OWNER；禁止放宽检查取得 PASS；旧截图/旧 PASS 不可复用。"
+}

@@ -1,0 +1,435 @@
+{
+  "status": "PASS",
+  "batch_id": "ABT-20261213-01",
+  "round": "R8-P1",
+  "totals": {
+    "pages": 48,
+    "body_sections": 468,
+    "body_paragraphs": 1452,
+    "body_list_items": 0,
+    "tables": 36,
+    "table_rows": 180,
+    "facts": 888,
+    "fact_fields": 4548,
+    "sources": 516,
+    "source_fields": 3612,
+    "image_refs": 96,
+    "disclosures": 96,
+    "images": 8
+  },
+  "pages_ok": 48,
+  "page_count": 48,
+  "images": [
+    {
+      "file": "BG-01-hero-container-yard.jpg",
+      "sha256": "5014a2d9589840a0ec2130306ea0d52101684b953014e6ec99df49f6fb57ed1c",
+      "bytes": 273972,
+      "frozen_sha256": "5014a2d9589840a0ec2130306ea0d52101684b953014e6ec99df49f6fb57ed1c",
+      "frozen_bytes": 273972,
+      "ok": true
+    },
+    {
+      "file": "BG-01-inline-container-depot.jpg",
+      "sha256": "022f642b52d2eecceb0e486901e729699272cdb5b7ed71a5cef3e8a6d314572e",
+      "bytes": 151709,
+      "frozen_sha256": "022f642b52d2eecceb0e486901e729699272cdb5b7ed71a5cef3e8a6d314572e",
+      "frozen_bytes": 151709,
+      "ok": true
+    },
+    {
+      "file": "BG-03-hero-car-carrier.jpg",
+      "sha256": "afa9291008082ba82bc1f4048d41601ca0c78d0c355183f64db0ec31c4ae42b0",
+      "bytes": 234795,
+      "frozen_sha256": "afa9291008082ba82bc1f4048d41601ca0c78d0c355183f64db0ec31c4ae42b0",
+      "frozen_bytes": 234795,
+      "ok": true
+    },
+    {
+      "file": "BG-03-inline-car-carrier-deck.jpg",
+      "sha256": "6e2aa256e0cb9d4f238da772de49ea941a2209705504bb610b5a457e675767aa",
+      "bytes": 121641,
+      "frozen_sha256": "6e2aa256e0cb9d4f238da772de49ea941a2209705504bb610b5a457e675767aa",
+      "frozen_bytes": 121641,
+      "ok": true
+    },
+    {
+      "file": "FV-02-hero-ranger-4x4.jpg",
+      "sha256": "a6e05caf8d649af8167b1ad89da80b8077873330c0d1b71cee26550b93f28fb4",
+      "bytes": 66219,
+      "frozen_sha256": "a6e05caf8d649af8167b1ad89da80b8077873330c0d1b71cee26550b93f28fb4",
+      "frozen_bytes": 66219,
+      "ok": true
+    },
+    {
+      "file": "FV-02-inline-ranger-interior.jpg",
+      "sha256": "1813feb294d615d1cc6c4a4eb862797c605c93dad8a7f6a6c80ee82d43e6d7cd",
+      "bytes": 180094,
+      "frozen_sha256": "1813feb294d615d1cc6c4a4eb862797c605c93dad8a7f6a6c80ee82d43e6d7cd",
+      "frozen_bytes": 180094,
+      "ok": true
+    },
+    {
+      "file": "FV-04-hero-mitsubishi-triton.jpg",
+      "sha256": "6aca879bc6a8f247d4b4876adb072094d28a7ed574ceec0e349d25cea69d0301",
+      "bytes": 345495,
+      "frozen_sha256": "6aca879bc6a8f247d4b4876adb072094d28a7ed574ceec0e349d25cea69d0301",
+      "frozen_bytes": 345495,
+      "ok": true
+    },
+    {
+      "file": "FV-04-inline-mitsubishi-triton-interior.jpg",
+      "sha256": "95ab0dc0001c73b0144fd34a627554fff760acf86fbdfd1e7c2b7f13c56c25a1",
+      "bytes": 105363,
+      "frozen_sha256": "95ab0dc0001c73b0144fd34a627554fff760acf86fbdfd1e7c2b7f13c56c25a1",
+      "frozen_bytes": 105363,
+      "ok": true
+    }
+  ],
+  "r8p1_input_zero_drift_vs_r8": {
+    "compared_pages": 48,
+    "identical_pages": 48,
+    "compared_images": 8,
+    "identical_images": 8,
+    "different": []
+  },
+  "issues": [],
+  "pages": [
+    {
+      "path": "en/vehicles/ford-ranger-morocco-autohall-starting-price-check.html",
+      "article": "FV-02",
+      "language": "en",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "fr/vehicles/ford-ranger-morocco-autohall-starting-price-check.html",
+      "article": "FV-02",
+      "language": "fr",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "de/vehicles/ford-ranger-morocco-autohall-starting-price-check.html",
+      "article": "FV-02",
+      "language": "de",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "es/vehicles/ford-ranger-morocco-autohall-starting-price-check.html",
+      "article": "FV-02",
+      "language": "es",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "pt-br/vehicles/ford-ranger-morocco-autohall-starting-price-check.html",
+      "article": "FV-02",
+      "language": "pt-br",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "ja/vehicles/ford-ranger-morocco-autohall-starting-price-check.html",
+      "article": "FV-02",
+      "language": "ja",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "ko/vehicles/ford-ranger-morocco-autohall-starting-price-check.html",
+      "article": "FV-02",
+      "language": "ko",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "vi/vehicles/ford-ranger-morocco-autohall-starting-price-check.html",
+      "article": "FV-02",
+      "language": "vi",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "th/vehicles/ford-ranger-morocco-autohall-starting-price-check.html",
+      "article": "FV-02",
+      "language": "th",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "id/vehicles/ford-ranger-morocco-autohall-starting-price-check.html",
+      "article": "FV-02",
+      "language": "id",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "ar/vehicles/ford-ranger-morocco-autohall-starting-price-check.html",
+      "article": "FV-02",
+      "language": "ar",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "zh/vehicles/ford-ranger-morocco-autohall-starting-price-check.html",
+      "article": "FV-02",
+      "language": "zh",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "en/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "article": "FV-04",
+      "language": "en",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "fr/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "article": "FV-04",
+      "language": "fr",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "de/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "article": "FV-04",
+      "language": "de",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "es/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "article": "FV-04",
+      "language": "es",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "pt-br/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "article": "FV-04",
+      "language": "pt-br",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "ja/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "article": "FV-04",
+      "language": "ja",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "ko/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "article": "FV-04",
+      "language": "ko",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "vi/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "article": "FV-04",
+      "language": "vi",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "th/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "article": "FV-04",
+      "language": "th",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "id/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "article": "FV-04",
+      "language": "id",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "ar/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "article": "FV-04",
+      "language": "ar",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "zh/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "article": "FV-04",
+      "language": "zh",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "en/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "article": "BG-01",
+      "language": "en",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "fr/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "article": "BG-01",
+      "language": "fr",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "de/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "article": "BG-01",
+      "language": "de",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "es/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "article": "BG-01",
+      "language": "es",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "pt-br/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "article": "BG-01",
+      "language": "pt-br",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "ja/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "article": "BG-01",
+      "language": "ja",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "ko/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "article": "BG-01",
+      "language": "ko",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "vi/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "article": "BG-01",
+      "language": "vi",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "th/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "article": "BG-01",
+      "language": "th",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "id/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "article": "BG-01",
+      "language": "id",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "ar/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "article": "BG-01",
+      "language": "ar",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "zh/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "article": "BG-01",
+      "language": "zh",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "en/guides/peru-new-vehicle-import-document-chain.html",
+      "article": "BG-03",
+      "language": "en",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "fr/guides/peru-new-vehicle-import-document-chain.html",
+      "article": "BG-03",
+      "language": "fr",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "de/guides/peru-new-vehicle-import-document-chain.html",
+      "article": "BG-03",
+      "language": "de",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "es/guides/peru-new-vehicle-import-document-chain.html",
+      "article": "BG-03",
+      "language": "es",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "pt-br/guides/peru-new-vehicle-import-document-chain.html",
+      "article": "BG-03",
+      "language": "pt-br",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "ja/guides/peru-new-vehicle-import-document-chain.html",
+      "article": "BG-03",
+      "language": "ja",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "ko/guides/peru-new-vehicle-import-document-chain.html",
+      "article": "BG-03",
+      "language": "ko",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "vi/guides/peru-new-vehicle-import-document-chain.html",
+      "article": "BG-03",
+      "language": "vi",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "th/guides/peru-new-vehicle-import-document-chain.html",
+      "article": "BG-03",
+      "language": "th",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "id/guides/peru-new-vehicle-import-document-chain.html",
+      "article": "BG-03",
+      "language": "id",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "ar/guides/peru-new-vehicle-import-document-chain.html",
+      "article": "BG-03",
+      "language": "ar",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "path": "zh/guides/peru-new-vehicle-import-document-chain.html",
+      "article": "BG-03",
+      "language": "zh",
+      "ok": true,
+      "errors": []
+    }
+  ],
+  "proof_rule": "Generated public HTML is checked sentence-by-sentence and field-by-field against the frozen R8-P1 page JSON; image binaries are checked against frozen SHA-256 and byte length. No body text, fact value, table cell, source field or image file may drift."
+}
