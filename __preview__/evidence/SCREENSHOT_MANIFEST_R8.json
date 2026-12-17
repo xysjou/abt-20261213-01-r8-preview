@@ -1,0 +1,1651 @@
+{
+  "count": 163,
+  "by_kind": {
+    "detail-desktop": 48,
+    "detail-responsive": 20,
+    "detail-mobile": 48,
+    "table-scroll": 6,
+    "facts-panel": 1,
+    "home": 24,
+    "home-responsive": 8,
+    "section": 8
+  },
+  "by_viewport": {
+    "1440x900": 63,
+    "768x1024": 16,
+    "390x844": 62,
+    "360x800": 22
+  },
+  "screenshots": [
+    {
+      "file": "detail__ar__BG-01__1440.png",
+      "url": "/__preview__/screenshots/detail__ar__BG-01__1440.png",
+      "sha256": "e12e66d502a1daa1015c803dee4f696267c5fe9c6fa1eb392e7d5bd38719e176",
+      "bytes": 150445,
+      "viewport": "1440x900",
+      "page": "ar/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__ar__BG-01__360.png",
+      "url": "/__preview__/screenshots/detail__ar__BG-01__360.png",
+      "sha256": "42a9f2cd4e4bd9a79bdb5770701fdeb1f7929e611eea4135d1fff6b56f367a2f",
+      "bytes": 70252,
+      "viewport": "360x800",
+      "page": "ar/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "kind": "detail-responsive",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__ar__BG-01__390.png",
+      "url": "/__preview__/screenshots/detail__ar__BG-01__390.png",
+      "sha256": "9986c7fd4d61385d3ff7e9f66945a3c8393a6ee9b643e32a836fdadcfda24796",
+      "bytes": 86392,
+      "viewport": "390x844",
+      "page": "ar/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__ar__BG-01__768.png",
+      "url": "/__preview__/screenshots/detail__ar__BG-01__768.png",
+      "sha256": "ff084c77b5c2e20005a43b71c2686f1f8396ddf043bac308ae1dde9b47b33474",
+      "bytes": 140750,
+      "viewport": "768x1024",
+      "page": "ar/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "kind": "detail-responsive",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__ar__BG-03__1440.png",
+      "url": "/__preview__/screenshots/detail__ar__BG-03__1440.png",
+      "sha256": "bcbfa772f5882833423824a139075a803cb2d6914ba2a278fdd2a8bb6ca772ea",
+      "bytes": 149750,
+      "viewport": "1440x900",
+      "page": "ar/guides/peru-new-vehicle-import-document-chain.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__ar__BG-03__390.png",
+      "url": "/__preview__/screenshots/detail__ar__BG-03__390.png",
+      "sha256": "361a384b7ee9ab0fd681d09bfd8093739ce4068eefaa2b3f2889a7b4575fe0ef",
+      "bytes": 83483,
+      "viewport": "390x844",
+      "page": "ar/guides/peru-new-vehicle-import-document-chain.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__ar__FV-02__1440.png",
+      "url": "/__preview__/screenshots/detail__ar__FV-02__1440.png",
+      "sha256": "3692448c0916a710bcd0e4fcaab7736009a480a0c7d9ed5dabfdeb3f6520984d",
+      "bytes": 459973,
+      "viewport": "1440x900",
+      "page": "ar/vehicles/ford-ranger-morocco-autohall-starting-price-check.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__ar__FV-02__390.png",
+      "url": "/__preview__/screenshots/detail__ar__FV-02__390.png",
+      "sha256": "375cda3581cd53b7985f4f000a60b895dfd650211d157a4d9709dd767b2ffe26",
+      "bytes": 98904,
+      "viewport": "390x844",
+      "page": "ar/vehicles/ford-ranger-morocco-autohall-starting-price-check.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__ar__FV-04__1440.png",
+      "url": "/__preview__/screenshots/detail__ar__FV-04__1440.png",
+      "sha256": "0014e6c90884c6f76f44c58439fdac248dc36c64045e5d9852844f816c22973e",
+      "bytes": 514816,
+      "viewport": "1440x900",
+      "page": "ar/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__ar__FV-04__360.png",
+      "url": "/__preview__/screenshots/detail__ar__FV-04__360.png",
+      "sha256": "d66070234a6e9f7bdd4c7bcb7cfd678d43163cb4d33f8b4781afdfe0ef8255a9",
+      "bytes": 78559,
+      "viewport": "360x800",
+      "page": "ar/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "kind": "detail-responsive",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__ar__FV-04__390.png",
+      "url": "/__preview__/screenshots/detail__ar__FV-04__390.png",
+      "sha256": "888b77391b6388a59fda927183e0784df7578d06640742e602daee3c141bb75f",
+      "bytes": 124302,
+      "viewport": "390x844",
+      "page": "ar/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__ar__FV-04__768.png",
+      "url": "/__preview__/screenshots/detail__ar__FV-04__768.png",
+      "sha256": "483a371d0ec6ac37e0fbe812c369255cf42a59289428fd553e0319721e37eb52",
+      "bytes": 628512,
+      "viewport": "768x1024",
+      "page": "ar/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "kind": "detail-responsive",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__de__BG-01__1440.png",
+      "url": "/__preview__/screenshots/detail__de__BG-01__1440.png",
+      "sha256": "145cf87b9760ebecedadbb37d3f2bc5193e03572bd7589fd35f3ac8af6ceb05e",
+      "bytes": 190106,
+      "viewport": "1440x900",
+      "page": "de/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__de__BG-01__390.png",
+      "url": "/__preview__/screenshots/detail__de__BG-01__390.png",
+      "sha256": "709aea1e0c27cc77eef3639d9c82af76f9b3e30c932d6610e7f7682e9c5f4db4",
+      "bytes": 71480,
+      "viewport": "390x844",
+      "page": "de/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__de__BG-03__1440.png",
+      "url": "/__preview__/screenshots/detail__de__BG-03__1440.png",
+      "sha256": "d14ee2c225b9690fb0549e725bf02c9bb08457855ba77b4e17b4aefc2c81b553",
+      "bytes": 180149,
+      "viewport": "1440x900",
+      "page": "de/guides/peru-new-vehicle-import-document-chain.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__de__BG-03__390.png",
+      "url": "/__preview__/screenshots/detail__de__BG-03__390.png",
+      "sha256": "a5853d3d7e11eda2b13e550de05cb7552c297b42e04f69d93cac67525bf21a1b",
+      "bytes": 71417,
+      "viewport": "390x844",
+      "page": "de/guides/peru-new-vehicle-import-document-chain.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__de__FV-02__1440.png",
+      "url": "/__preview__/screenshots/detail__de__FV-02__1440.png",
+      "sha256": "95067194fc57c8327893b7182465d4d474ec1994ae71f56f79f7c45fc4c50672",
+      "bytes": 508624,
+      "viewport": "1440x900",
+      "page": "de/vehicles/ford-ranger-morocco-autohall-starting-price-check.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__de__FV-02__390.png",
+      "url": "/__preview__/screenshots/detail__de__FV-02__390.png",
+      "sha256": "5ee3c19f4bb896310a8dafb6c7671836bc6f054b35e91ab7d752437b9a96a564",
+      "bytes": 91520,
+      "viewport": "390x844",
+      "page": "de/vehicles/ford-ranger-morocco-autohall-starting-price-check.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__de__FV-04__1440.png",
+      "url": "/__preview__/screenshots/detail__de__FV-04__1440.png",
+      "sha256": "fdf0375646006b1acf4213705a1a3aabb142a53adba0bf08d968771dd9d07965",
+      "bytes": 572578,
+      "viewport": "1440x900",
+      "page": "de/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__de__FV-04__390.png",
+      "url": "/__preview__/screenshots/detail__de__FV-04__390.png",
+      "sha256": "717a6487cd91569e77bb20bb6e6ecf1cc7ec74539c4c7ec8f4f88a14741abdf1",
+      "bytes": 99344,
+      "viewport": "390x844",
+      "page": "de/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__en__BG-01__1440.png",
+      "url": "/__preview__/screenshots/detail__en__BG-01__1440.png",
+      "sha256": "500af29a409149abf13e878c98207a5790ef14d3c0b69243891b9e0e45523742",
+      "bytes": 174487,
+      "viewport": "1440x900",
+      "page": "en/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__en__BG-01__360.png",
+      "url": "/__preview__/screenshots/detail__en__BG-01__360.png",
+      "sha256": "ff32fe8320ac5fc260e624dc831607ab3500786b113dd1e35d0b7125e068554f",
+      "bytes": 63621,
+      "viewport": "360x800",
+      "page": "en/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "kind": "detail-responsive",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__en__BG-01__390.png",
+      "url": "/__preview__/screenshots/detail__en__BG-01__390.png",
+      "sha256": "6110e7fdb084f895f1494ac217d9284ef8bb0b44336009e89c0ccdbd1db343db",
+      "bytes": 70627,
+      "viewport": "390x844",
+      "page": "en/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__en__BG-01__768.png",
+      "url": "/__preview__/screenshots/detail__en__BG-01__768.png",
+      "sha256": "5a67f30193826fbaae87feb8e7f5982125323e298d62c33e03147943e40247fe",
+      "bytes": 165253,
+      "viewport": "768x1024",
+      "page": "en/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "kind": "detail-responsive",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__en__BG-03__1440.png",
+      "url": "/__preview__/screenshots/detail__en__BG-03__1440.png",
+      "sha256": "c2ac0bf2382f8d4dbd9cbc921b9176e6116bd535110d12371e75a2621f43b2f6",
+      "bytes": 167066,
+      "viewport": "1440x900",
+      "page": "en/guides/peru-new-vehicle-import-document-chain.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__en__BG-03__360.png",
+      "url": "/__preview__/screenshots/detail__en__BG-03__360.png",
+      "sha256": "63a20a0ebbd88ed8bb7f969be77de41b9254c4de627a8a695b831a4c1b16b903",
+      "bytes": 66458,
+      "viewport": "360x800",
+      "page": "en/guides/peru-new-vehicle-import-document-chain.html",
+      "kind": "detail-responsive",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__en__BG-03__390.png",
+      "url": "/__preview__/screenshots/detail__en__BG-03__390.png",
+      "sha256": "94de1035577feb73e3bf67d5f48b9247174b334fc7172cf3166d82585332af2a",
+      "bytes": 70465,
+      "viewport": "390x844",
+      "page": "en/guides/peru-new-vehicle-import-document-chain.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__en__BG-03__768.png",
+      "url": "/__preview__/screenshots/detail__en__BG-03__768.png",
+      "sha256": "f21a5d0472ae6202f11620cdee7350f8b8eb1b1ad41a78bb32590d520ec81eb2",
+      "bytes": 157452,
+      "viewport": "768x1024",
+      "page": "en/guides/peru-new-vehicle-import-document-chain.html",
+      "kind": "detail-responsive",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__en__FV-02__1440.png",
+      "url": "/__preview__/screenshots/detail__en__FV-02__1440.png",
+      "sha256": "0eff7e14010021a77a4778c8a3856895af9c56c7198619152d3b71243f36299d",
+      "bytes": 510051,
+      "viewport": "1440x900",
+      "page": "en/vehicles/ford-ranger-morocco-autohall-starting-price-check.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__en__FV-02__360.png",
+      "url": "/__preview__/screenshots/detail__en__FV-02__360.png",
+      "sha256": "fad46cbb673be5d4588fc0a2c05794dcdcc14cdb763d1baf2f9aef4305edafca",
+      "bytes": 80345,
+      "viewport": "360x800",
+      "page": "en/vehicles/ford-ranger-morocco-autohall-starting-price-check.html",
+      "kind": "detail-responsive",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__en__FV-02__390.png",
+      "url": "/__preview__/screenshots/detail__en__FV-02__390.png",
+      "sha256": "1fce3c6c9843d6ca379fce144e7d9dff1ae6ec54c314a209f11a1255f81f9c45",
+      "bytes": 91649,
+      "viewport": "390x844",
+      "page": "en/vehicles/ford-ranger-morocco-autohall-starting-price-check.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__en__FV-02__768.png",
+      "url": "/__preview__/screenshots/detail__en__FV-02__768.png",
+      "sha256": "d9ddda3073ede2ee3d5d06a5a2eb0ae70090d5cf4286c79a0ce01ca5601e64e0",
+      "bytes": 235650,
+      "viewport": "768x1024",
+      "page": "en/vehicles/ford-ranger-morocco-autohall-starting-price-check.html",
+      "kind": "detail-responsive",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__en__FV-04__1440.png",
+      "url": "/__preview__/screenshots/detail__en__FV-04__1440.png",
+      "sha256": "3c7cd07f1f740fb8791708f1acde06a504d94a30388c8b7ab4f9e17e0b28e58c",
+      "bytes": 560959,
+      "viewport": "1440x900",
+      "page": "en/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__en__FV-04__360.png",
+      "url": "/__preview__/screenshots/detail__en__FV-04__360.png",
+      "sha256": "039348b08367ea6f0a9268621f66f7c8f5bc51adee081e84dee5d75d9d701fdf",
+      "bytes": 81073,
+      "viewport": "360x800",
+      "page": "en/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "kind": "detail-responsive",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__en__FV-04__390.png",
+      "url": "/__preview__/screenshots/detail__en__FV-04__390.png",
+      "sha256": "d13b500def99477f0bb25770228d4b9f32162315e87043cf9abd733ba76cef11",
+      "bytes": 99825,
+      "viewport": "390x844",
+      "page": "en/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__en__FV-04__768.png",
+      "url": "/__preview__/screenshots/detail__en__FV-04__768.png",
+      "sha256": "6c8aacabf6685a8711d307e0c8deb08eaca43b6c95cfc324e0dc0e8d6950bc15",
+      "bytes": 469345,
+      "viewport": "768x1024",
+      "page": "en/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "kind": "detail-responsive",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__es__BG-01__1440.png",
+      "url": "/__preview__/screenshots/detail__es__BG-01__1440.png",
+      "sha256": "dc71eb5404d194bfba119ff9117b9a2e02b0f6dffa035d9fc423d41dcbb43940",
+      "bytes": 179157,
+      "viewport": "1440x900",
+      "page": "es/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__es__BG-01__390.png",
+      "url": "/__preview__/screenshots/detail__es__BG-01__390.png",
+      "sha256": "5ef8ef1e18a4a5e4a4ec4eafc578972c57cf667e0f9e95acb96da8c366004419",
+      "bytes": 71429,
+      "viewport": "390x844",
+      "page": "es/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__es__BG-03__1440.png",
+      "url": "/__preview__/screenshots/detail__es__BG-03__1440.png",
+      "sha256": "08c2b1f6e7ac9b0056beb9da97ca65b9a694ea67e18f942790f305414c72ebfb",
+      "bytes": 166254,
+      "viewport": "1440x900",
+      "page": "es/guides/peru-new-vehicle-import-document-chain.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__es__BG-03__390.png",
+      "url": "/__preview__/screenshots/detail__es__BG-03__390.png",
+      "sha256": "28037344a0437c6fdb8c2bbad48eb8ce7a5d2d6d5d52086b512074ec09b00f35",
+      "bytes": 69023,
+      "viewport": "390x844",
+      "page": "es/guides/peru-new-vehicle-import-document-chain.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__es__FV-02__1440.png",
+      "url": "/__preview__/screenshots/detail__es__FV-02__1440.png",
+      "sha256": "82d4cca6e57203dcb590bc3f67989bfd13a910c997264e1f3d3a560d5a4ea543",
+      "bytes": 491325,
+      "viewport": "1440x900",
+      "page": "es/vehicles/ford-ranger-morocco-autohall-starting-price-check.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__es__FV-02__390.png",
+      "url": "/__preview__/screenshots/detail__es__FV-02__390.png",
+      "sha256": "9104538ae917852aec92e15342b3f3e7bdbe1e51c75535976a6a70965288e8dc",
+      "bytes": 91944,
+      "viewport": "390x844",
+      "page": "es/vehicles/ford-ranger-morocco-autohall-starting-price-check.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__es__FV-04__1440.png",
+      "url": "/__preview__/screenshots/detail__es__FV-04__1440.png",
+      "sha256": "a46e54a36a02323a7720c024b59b1b6de4de07fd392fd88d9bfc76362d3adc5b",
+      "bytes": 574520,
+      "viewport": "1440x900",
+      "page": "es/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__es__FV-04__390.png",
+      "url": "/__preview__/screenshots/detail__es__FV-04__390.png",
+      "sha256": "e91cdd1ceb7f36890fcdff8c46fa4dd287654f7c26d97b65c7218ee55a2b6825",
+      "bytes": 95100,
+      "viewport": "390x844",
+      "page": "es/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__fr__BG-01__1440.png",
+      "url": "/__preview__/screenshots/detail__fr__BG-01__1440.png",
+      "sha256": "c133cdf7c4fec3a53731fc43bba77d6238e453c7ee95f9f187bda39d89f6665a",
+      "bytes": 192091,
+      "viewport": "1440x900",
+      "page": "fr/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__fr__BG-01__390.png",
+      "url": "/__preview__/screenshots/detail__fr__BG-01__390.png",
+      "sha256": "011083a40b718a4a616fae1bb1b224f6f1c38238ee7163baade8fbd12c63156f",
+      "bytes": 71014,
+      "viewport": "390x844",
+      "page": "fr/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__fr__BG-03__1440.png",
+      "url": "/__preview__/screenshots/detail__fr__BG-03__1440.png",
+      "sha256": "cf7b064346ff9fba998cd0fb9121de98f38120e14131bd347b01c926a4e2b543",
+      "bytes": 176905,
+      "viewport": "1440x900",
+      "page": "fr/guides/peru-new-vehicle-import-document-chain.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__fr__BG-03__390.png",
+      "url": "/__preview__/screenshots/detail__fr__BG-03__390.png",
+      "sha256": "c6a155adb5e8c8b75b139572b899201b50fda7cccf27765429ad84c3759614e2",
+      "bytes": 67947,
+      "viewport": "390x844",
+      "page": "fr/guides/peru-new-vehicle-import-document-chain.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__fr__FV-02__1440.png",
+      "url": "/__preview__/screenshots/detail__fr__FV-02__1440.png",
+      "sha256": "6e7df9b2f6e37f2b67c5aaacfccb8a3ce54f49499a1c5bb368c3339c4fbbeccd",
+      "bytes": 506689,
+      "viewport": "1440x900",
+      "page": "fr/vehicles/ford-ranger-morocco-autohall-starting-price-check.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__fr__FV-02__390.png",
+      "url": "/__preview__/screenshots/detail__fr__FV-02__390.png",
+      "sha256": "b5ca7570aa4115a76f1dfd7b0f4f25ba3054cd009da68f9c96e12fd644b24b57",
+      "bytes": 94658,
+      "viewport": "390x844",
+      "page": "fr/vehicles/ford-ranger-morocco-autohall-starting-price-check.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__fr__FV-04__1440.png",
+      "url": "/__preview__/screenshots/detail__fr__FV-04__1440.png",
+      "sha256": "371fb75faa0f358326de5495039c6e952ed08de07f6df333bd86cef259e74946",
+      "bytes": 575555,
+      "viewport": "1440x900",
+      "page": "fr/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__fr__FV-04__390.png",
+      "url": "/__preview__/screenshots/detail__fr__FV-04__390.png",
+      "sha256": "32f73e8b0dc09fed16d3f7a25979d2f268ccca7c3892665062f19bb0aea84518",
+      "bytes": 94503,
+      "viewport": "390x844",
+      "page": "fr/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__id__BG-01__1440.png",
+      "url": "/__preview__/screenshots/detail__id__BG-01__1440.png",
+      "sha256": "265742086caa71897332809c44e990c1c31c0e84ed97a615cd4ba58832957e75",
+      "bytes": 171401,
+      "viewport": "1440x900",
+      "page": "id/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__id__BG-01__390.png",
+      "url": "/__preview__/screenshots/detail__id__BG-01__390.png",
+      "sha256": "3299c214bb3bd3519a32ae91b8dfef70aad64ca2501ad2800f75deafad55343b",
+      "bytes": 72188,
+      "viewport": "390x844",
+      "page": "id/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__id__BG-03__1440.png",
+      "url": "/__preview__/screenshots/detail__id__BG-03__1440.png",
+      "sha256": "74eb05011fc67b8d73392eb179bae40c43af89dde3636e9ff921b980fcf05fc1",
+      "bytes": 169495,
+      "viewport": "1440x900",
+      "page": "id/guides/peru-new-vehicle-import-document-chain.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__id__BG-03__390.png",
+      "url": "/__preview__/screenshots/detail__id__BG-03__390.png",
+      "sha256": "185df160f768418531a5b33c728ff8cac5528a786a14a23d5b7b12018b03dbc9",
+      "bytes": 69331,
+      "viewport": "390x844",
+      "page": "id/guides/peru-new-vehicle-import-document-chain.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__id__FV-02__1440.png",
+      "url": "/__preview__/screenshots/detail__id__FV-02__1440.png",
+      "sha256": "d421361a3e6c26761e89a9fce04fbe805b702df3ab3af50383d4f12c9e81f39f",
+      "bytes": 504020,
+      "viewport": "1440x900",
+      "page": "id/vehicles/ford-ranger-morocco-autohall-starting-price-check.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__id__FV-02__390.png",
+      "url": "/__preview__/screenshots/detail__id__FV-02__390.png",
+      "sha256": "1a1ef1a754c399a834e98ad9d4452ba2dbe414f80f86400debda75d184ae5e5c",
+      "bytes": 91117,
+      "viewport": "390x844",
+      "page": "id/vehicles/ford-ranger-morocco-autohall-starting-price-check.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__id__FV-04__1440.png",
+      "url": "/__preview__/screenshots/detail__id__FV-04__1440.png",
+      "sha256": "58b2f7d2febe44eb3ed93b77bed10deaf236ec5489f69f802ee58d5c1ab7b9ec",
+      "bytes": 558704,
+      "viewport": "1440x900",
+      "page": "id/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__id__FV-04__390.png",
+      "url": "/__preview__/screenshots/detail__id__FV-04__390.png",
+      "sha256": "09d8f8fd60175eb073d2475bc1bcf68f231a17872313e6a1c92171b7da70e741",
+      "bytes": 91232,
+      "viewport": "390x844",
+      "page": "id/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__ja__BG-01__1440.png",
+      "url": "/__preview__/screenshots/detail__ja__BG-01__1440.png",
+      "sha256": "1d8d0c4755bc2b672493e8c17686bcd5d122ab9cceb616413cace6a96b793ee0",
+      "bytes": 229882,
+      "viewport": "1440x900",
+      "page": "ja/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__ja__BG-01__390.png",
+      "url": "/__preview__/screenshots/detail__ja__BG-01__390.png",
+      "sha256": "7d1c6fde68f591858b3295ae67011dbc403a8f335200e1ca2f40bb5c1a934979",
+      "bytes": 106594,
+      "viewport": "390x844",
+      "page": "ja/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__ja__BG-03__1440.png",
+      "url": "/__preview__/screenshots/detail__ja__BG-03__1440.png",
+      "sha256": "008ff9f86506cc4a6a97f5df6d2ff34b9f10e83ed14c699cfd7c68be8639c917",
+      "bytes": 204315,
+      "viewport": "1440x900",
+      "page": "ja/guides/peru-new-vehicle-import-document-chain.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__ja__BG-03__390.png",
+      "url": "/__preview__/screenshots/detail__ja__BG-03__390.png",
+      "sha256": "7575cd17ce11461ff779453d19a0b80fd88c406c8bf0cb8ab80e865e268722b7",
+      "bytes": 107957,
+      "viewport": "390x844",
+      "page": "ja/guides/peru-new-vehicle-import-document-chain.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__ja__FV-02__1440.png",
+      "url": "/__preview__/screenshots/detail__ja__FV-02__1440.png",
+      "sha256": "7a11f37ab342c4f5da8ff4aaced67c5b6a71c6e1171dce8c812486e93b31bb00",
+      "bytes": 549863,
+      "viewport": "1440x900",
+      "page": "ja/vehicles/ford-ranger-morocco-autohall-starting-price-check.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__ja__FV-02__390.png",
+      "url": "/__preview__/screenshots/detail__ja__FV-02__390.png",
+      "sha256": "05bdd5a1fb9ebb1d19acbedca5359d12600887952276e0085e45e8a907d9c9a9",
+      "bytes": 104625,
+      "viewport": "390x844",
+      "page": "ja/vehicles/ford-ranger-morocco-autohall-starting-price-check.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__ja__FV-04__1440.png",
+      "url": "/__preview__/screenshots/detail__ja__FV-04__1440.png",
+      "sha256": "ecc9a6d6d749001025e6f2a00e1829f571ee41e1a8e759ef15bb4bc6f5f12e11",
+      "bytes": 575493,
+      "viewport": "1440x900",
+      "page": "ja/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__ja__FV-04__390.png",
+      "url": "/__preview__/screenshots/detail__ja__FV-04__390.png",
+      "sha256": "4c15f29a28be59e3a7586eb89ad783284f8f774b120b1dc937295f9748f54fc1",
+      "bytes": 119305,
+      "viewport": "390x844",
+      "page": "ja/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__ko__BG-01__1440.png",
+      "url": "/__preview__/screenshots/detail__ko__BG-01__1440.png",
+      "sha256": "31d5e55ac8a8b11eac093e4778c4be0b6d980c8cca40199f32e3bfa3a2f2d387",
+      "bytes": 164375,
+      "viewport": "1440x900",
+      "page": "ko/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__ko__BG-01__390.png",
+      "url": "/__preview__/screenshots/detail__ko__BG-01__390.png",
+      "sha256": "40d674657b4d2a68636f5a48d501c8b0539ea4767e0affda5afe4ec9f80a07d5",
+      "bytes": 92091,
+      "viewport": "390x844",
+      "page": "ko/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__ko__BG-03__1440.png",
+      "url": "/__preview__/screenshots/detail__ko__BG-03__1440.png",
+      "sha256": "084151ec9f3c88f56bf273caef437f9f9ecf3bd45939899387488c9b1f30eaa3",
+      "bytes": 149958,
+      "viewport": "1440x900",
+      "page": "ko/guides/peru-new-vehicle-import-document-chain.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__ko__BG-03__390.png",
+      "url": "/__preview__/screenshots/detail__ko__BG-03__390.png",
+      "sha256": "57d885db6a54b00bb9a1149a635475096b5bd900db5f7c626b0b4d5e78c13f48",
+      "bytes": 85684,
+      "viewport": "390x844",
+      "page": "ko/guides/peru-new-vehicle-import-document-chain.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__ko__FV-02__1440.png",
+      "url": "/__preview__/screenshots/detail__ko__FV-02__1440.png",
+      "sha256": "316512a12310a5140bc59cc1d1c2863018f3b1cbb99d0addb1f97ab11f6d106c",
+      "bytes": 474796,
+      "viewport": "1440x900",
+      "page": "ko/vehicles/ford-ranger-morocco-autohall-starting-price-check.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__ko__FV-02__390.png",
+      "url": "/__preview__/screenshots/detail__ko__FV-02__390.png",
+      "sha256": "a23bc3ead1c1f418113f70e83d4540272ded11e4929140401212366fa26c36ba",
+      "bytes": 104255,
+      "viewport": "390x844",
+      "page": "ko/vehicles/ford-ranger-morocco-autohall-starting-price-check.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__ko__FV-04__1440.png",
+      "url": "/__preview__/screenshots/detail__ko__FV-04__1440.png",
+      "sha256": "e53de2a886963a664b6cc452af695fd52ee227b821f234dc7b8ade12c8c1fb15",
+      "bytes": 521090,
+      "viewport": "1440x900",
+      "page": "ko/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__ko__FV-04__390.png",
+      "url": "/__preview__/screenshots/detail__ko__FV-04__390.png",
+      "sha256": "79db9f66bb7e8a299370283ac81f74c844223e3f536fa23fb964cd4b0cb89dfa",
+      "bytes": 146126,
+      "viewport": "390x844",
+      "page": "ko/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__pt-br__BG-01__1440.png",
+      "url": "/__preview__/screenshots/detail__pt-br__BG-01__1440.png",
+      "sha256": "a928ac4b0c12460d23e8b9e1916e78c585e965665868e76689c2901f3fbe514a",
+      "bytes": 180918,
+      "viewport": "1440x900",
+      "page": "pt-br/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__pt-br__BG-01__390.png",
+      "url": "/__preview__/screenshots/detail__pt-br__BG-01__390.png",
+      "sha256": "916073346c9f6eb491b1a874bb627cacf3598e54618afb2aa5abd7faf2b7b9a2",
+      "bytes": 74198,
+      "viewport": "390x844",
+      "page": "pt-br/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__pt-br__BG-03__1440.png",
+      "url": "/__preview__/screenshots/detail__pt-br__BG-03__1440.png",
+      "sha256": "21ac8ed41ccfb17be5e3d9a2aee203f83571e86dc8a0997b3a0a41099e79ec8e",
+      "bytes": 178749,
+      "viewport": "1440x900",
+      "page": "pt-br/guides/peru-new-vehicle-import-document-chain.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__pt-br__BG-03__390.png",
+      "url": "/__preview__/screenshots/detail__pt-br__BG-03__390.png",
+      "sha256": "26a8134b832f36adf8e7f708bcdc0b8b2a4c3a9ec4fb6aa7aa7c0a3017690177",
+      "bytes": 72739,
+      "viewport": "390x844",
+      "page": "pt-br/guides/peru-new-vehicle-import-document-chain.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__pt-br__FV-02__1440.png",
+      "url": "/__preview__/screenshots/detail__pt-br__FV-02__1440.png",
+      "sha256": "5493aa1387fcee9baf590b775253b386ec566186271c3e9a6b2fac3aa1a5cb47",
+      "bytes": 511846,
+      "viewport": "1440x900",
+      "page": "pt-br/vehicles/ford-ranger-morocco-autohall-starting-price-check.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__pt-br__FV-02__390.png",
+      "url": "/__preview__/screenshots/detail__pt-br__FV-02__390.png",
+      "sha256": "adbedfd4af28de29611ddf38a398498f79286b4f18b6e2790f7e1a81ac205915",
+      "bytes": 91640,
+      "viewport": "390x844",
+      "page": "pt-br/vehicles/ford-ranger-morocco-autohall-starting-price-check.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__pt-br__FV-04__1440.png",
+      "url": "/__preview__/screenshots/detail__pt-br__FV-04__1440.png",
+      "sha256": "dc6d5c8bb9bd6f12c851b46a30aa4832ba4a13f15dffd78e1aa11441b12c27e8",
+      "bytes": 575751,
+      "viewport": "1440x900",
+      "page": "pt-br/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__pt-br__FV-04__390.png",
+      "url": "/__preview__/screenshots/detail__pt-br__FV-04__390.png",
+      "sha256": "77fb6a3ecef073e0ed25e193c1ed32d03d6378106388fb2929738faefc1d7cbf",
+      "bytes": 91437,
+      "viewport": "390x844",
+      "page": "pt-br/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__th__BG-01__1440.png",
+      "url": "/__preview__/screenshots/detail__th__BG-01__1440.png",
+      "sha256": "eca01b6c878dd7cf86f786e06d275b2fae48bc15c9748a586873aba9ccc5d2fa",
+      "bytes": 184456,
+      "viewport": "1440x900",
+      "page": "th/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__th__BG-01__360.png",
+      "url": "/__preview__/screenshots/detail__th__BG-01__360.png",
+      "sha256": "716e08011c60712dc5d9a2aa44c58dc8ecb0cbd850c6cbd662f4f130975063f2",
+      "bytes": 78030,
+      "viewport": "360x800",
+      "page": "th/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "kind": "detail-responsive",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__th__BG-01__390.png",
+      "url": "/__preview__/screenshots/detail__th__BG-01__390.png",
+      "sha256": "c5743a7a0447ceae972b44246a8bf7b7a37ec20b7b7f1c3323f91aa2e249d1c9",
+      "bytes": 88791,
+      "viewport": "390x844",
+      "page": "th/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__th__BG-01__768.png",
+      "url": "/__preview__/screenshots/detail__th__BG-01__768.png",
+      "sha256": "e1fdc34da8136dd3ef0a023f763567c846eda454029f04a1fd769c496273129e",
+      "bytes": 171552,
+      "viewport": "768x1024",
+      "page": "th/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "kind": "detail-responsive",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__th__BG-03__1440.png",
+      "url": "/__preview__/screenshots/detail__th__BG-03__1440.png",
+      "sha256": "c6bce204c375234b7618a4ee983abf4cf7e426ee96f8e341995c88a633cb00cf",
+      "bytes": 186416,
+      "viewport": "1440x900",
+      "page": "th/guides/peru-new-vehicle-import-document-chain.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__th__BG-03__390.png",
+      "url": "/__preview__/screenshots/detail__th__BG-03__390.png",
+      "sha256": "e6baa7162f302f218c1b87b824d688498e00a898a9cb0e6db92c04286ab59824",
+      "bytes": 91557,
+      "viewport": "390x844",
+      "page": "th/guides/peru-new-vehicle-import-document-chain.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__th__FV-02__1440.png",
+      "url": "/__preview__/screenshots/detail__th__FV-02__1440.png",
+      "sha256": "a3f332590170cb659c56f34267057aac7e2ee709459c248b30c4a0512898c49c",
+      "bytes": 521220,
+      "viewport": "1440x900",
+      "page": "th/vehicles/ford-ranger-morocco-autohall-starting-price-check.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__th__FV-02__390.png",
+      "url": "/__preview__/screenshots/detail__th__FV-02__390.png",
+      "sha256": "5a7a8f28e1c29b76928d77d3a57c533f7f2f00e7bf7e6b965e06c55c736e18b6",
+      "bytes": 103012,
+      "viewport": "390x844",
+      "page": "th/vehicles/ford-ranger-morocco-autohall-starting-price-check.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__th__FV-04__1440.png",
+      "url": "/__preview__/screenshots/detail__th__FV-04__1440.png",
+      "sha256": "22813ba87049dbe91747d5de79ce9e6c5575628dde2f5230be72b388a9dc75ea",
+      "bytes": 546846,
+      "viewport": "1440x900",
+      "page": "th/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__th__FV-04__360.png",
+      "url": "/__preview__/screenshots/detail__th__FV-04__360.png",
+      "sha256": "2b6d224ac78503699b6656c5962786aad221d198bf3f4c970c904b8b48cd7291",
+      "bytes": 92886,
+      "viewport": "360x800",
+      "page": "th/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "kind": "detail-responsive",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__th__FV-04__390.png",
+      "url": "/__preview__/screenshots/detail__th__FV-04__390.png",
+      "sha256": "ed95fb6b9b572d8c4ba68edc5c003421038dcb9d06196565d0976468cca85bbc",
+      "bytes": 129704,
+      "viewport": "390x844",
+      "page": "th/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__th__FV-04__768.png",
+      "url": "/__preview__/screenshots/detail__th__FV-04__768.png",
+      "sha256": "c1a3c5a237f1f0c7accc6a308f7c2f0b518feb01cba7216f9c82d77dfbe3d0b6",
+      "bytes": 588284,
+      "viewport": "768x1024",
+      "page": "th/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "kind": "detail-responsive",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__vi__BG-01__1440.png",
+      "url": "/__preview__/screenshots/detail__vi__BG-01__1440.png",
+      "sha256": "7cc83b78c130db3c3458b1e61ee9b85ada00af010d5f1f52fae1d30ec50cdf43",
+      "bytes": 179335,
+      "viewport": "1440x900",
+      "page": "vi/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__vi__BG-01__390.png",
+      "url": "/__preview__/screenshots/detail__vi__BG-01__390.png",
+      "sha256": "c35a6171e052d44705b616f9bd30aa77b87cc6b5bb81f902d9531b7a8170d131",
+      "bytes": 83205,
+      "viewport": "390x844",
+      "page": "vi/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__vi__BG-03__1440.png",
+      "url": "/__preview__/screenshots/detail__vi__BG-03__1440.png",
+      "sha256": "949d2a095971dab210271fe9510f03c119866f65a07394338798b63c0e302d9c",
+      "bytes": 183009,
+      "viewport": "1440x900",
+      "page": "vi/guides/peru-new-vehicle-import-document-chain.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__vi__BG-03__390.png",
+      "url": "/__preview__/screenshots/detail__vi__BG-03__390.png",
+      "sha256": "a01376c0638dd578c8841fc47b92d7bcfea5950af3a64e16299293ecf9afe8e2",
+      "bytes": 79452,
+      "viewport": "390x844",
+      "page": "vi/guides/peru-new-vehicle-import-document-chain.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__vi__FV-02__1440.png",
+      "url": "/__preview__/screenshots/detail__vi__FV-02__1440.png",
+      "sha256": "a563fa16be3459c423045b0e81560cc56be4772aceed30dee2f3f69c978226d8",
+      "bytes": 524370,
+      "viewport": "1440x900",
+      "page": "vi/vehicles/ford-ranger-morocco-autohall-starting-price-check.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__vi__FV-02__390.png",
+      "url": "/__preview__/screenshots/detail__vi__FV-02__390.png",
+      "sha256": "52462bc51aacb488d0fa2b00668908581d79336fa61230ee1ebce0576a98dbbb",
+      "bytes": 104200,
+      "viewport": "390x844",
+      "page": "vi/vehicles/ford-ranger-morocco-autohall-starting-price-check.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__vi__FV-04__1440.png",
+      "url": "/__preview__/screenshots/detail__vi__FV-04__1440.png",
+      "sha256": "90fce5f53e0908fa9e9bde363d2840957258bdefedc139f26fab102fa3ee4676",
+      "bytes": 554588,
+      "viewport": "1440x900",
+      "page": "vi/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__vi__FV-04__390.png",
+      "url": "/__preview__/screenshots/detail__vi__FV-04__390.png",
+      "sha256": "b7d2172e3dcf33c1ed8db673dbed738d73e686903609d73e1dc1c6d3750dcc13",
+      "bytes": 101428,
+      "viewport": "390x844",
+      "page": "vi/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__zh__BG-01__1440.png",
+      "url": "/__preview__/screenshots/detail__zh__BG-01__1440.png",
+      "sha256": "00611563ed51c99a1bbb533041719b2f35d5261e062a8eb751110a10961d5d2f",
+      "bytes": 192745,
+      "viewport": "1440x900",
+      "page": "zh/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__zh__BG-01__360.png",
+      "url": "/__preview__/screenshots/detail__zh__BG-01__360.png",
+      "sha256": "bd92ffa97731da9eeb4e48c13e161de72c5cab4d24a48c5a983ef83bbe8b3b9c",
+      "bytes": 102048,
+      "viewport": "360x800",
+      "page": "zh/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "kind": "detail-responsive",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__zh__BG-01__390.png",
+      "url": "/__preview__/screenshots/detail__zh__BG-01__390.png",
+      "sha256": "5635448fa8bbdf6d377a49ba5eacea7acd6630c08787bfc60c19d07f6b2362ac",
+      "bytes": 111890,
+      "viewport": "390x844",
+      "page": "zh/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__zh__BG-01__768.png",
+      "url": "/__preview__/screenshots/detail__zh__BG-01__768.png",
+      "sha256": "8cdb9405bf1372a74316858f71813f4c225973ed25d69513d35d650bd2cf99db",
+      "bytes": 180251,
+      "viewport": "768x1024",
+      "page": "zh/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "kind": "detail-responsive",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__zh__BG-03__1440.png",
+      "url": "/__preview__/screenshots/detail__zh__BG-03__1440.png",
+      "sha256": "00d16c5789c3818d4b9430ba3b9722d5a0f9470e9e66afab749fdb58d59f528c",
+      "bytes": 177223,
+      "viewport": "1440x900",
+      "page": "zh/guides/peru-new-vehicle-import-document-chain.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__zh__BG-03__390.png",
+      "url": "/__preview__/screenshots/detail__zh__BG-03__390.png",
+      "sha256": "5a23d91d17ddba669e5471cde8a3c33388ca496b698767e4af315f3bdf9bdfdc",
+      "bytes": 110287,
+      "viewport": "390x844",
+      "page": "zh/guides/peru-new-vehicle-import-document-chain.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__zh__FV-02__1440.png",
+      "url": "/__preview__/screenshots/detail__zh__FV-02__1440.png",
+      "sha256": "2a0a00c8021755d3402bea42261927fd1605043838e41a9077424a84818f6dc9",
+      "bytes": 527094,
+      "viewport": "1440x900",
+      "page": "zh/vehicles/ford-ranger-morocco-autohall-starting-price-check.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__zh__FV-02__390.png",
+      "url": "/__preview__/screenshots/detail__zh__FV-02__390.png",
+      "sha256": "648156632d894a9a4e034dd93599425c600f504bc2ce40073c314b30dc357e01",
+      "bytes": 125281,
+      "viewport": "390x844",
+      "page": "zh/vehicles/ford-ranger-morocco-autohall-starting-price-check.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__zh__FV-04__1440.png",
+      "url": "/__preview__/screenshots/detail__zh__FV-04__1440.png",
+      "sha256": "831ba92857051c30cf26db830d3fc02cdbc267ca7c224d6a496fc6b2c95a7aa1",
+      "bytes": 545844,
+      "viewport": "1440x900",
+      "page": "zh/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "kind": "detail-desktop",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__zh__FV-04__360.png",
+      "url": "/__preview__/screenshots/detail__zh__FV-04__360.png",
+      "sha256": "fbe63af007065f65cb3f826b19c3242b8a62c05431a1c3b03767db07ba9721cc",
+      "bytes": 114934,
+      "viewport": "360x800",
+      "page": "zh/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "kind": "detail-responsive",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__zh__FV-04__390.png",
+      "url": "/__preview__/screenshots/detail__zh__FV-04__390.png",
+      "sha256": "039730537d5f53e1028aad9b2d032f66b6b4ca0c10ef3093d957206c2cab4dea",
+      "bytes": 149421,
+      "viewport": "390x844",
+      "page": "zh/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "kind": "detail-mobile",
+      "note": "first screen"
+    },
+    {
+      "file": "detail__zh__FV-04__768.png",
+      "url": "/__preview__/screenshots/detail__zh__FV-04__768.png",
+      "sha256": "429261a7db7babd289551cbb295ab0bc5ce62638b56e13cb099d3fe37693e244",
+      "bytes": 641176,
+      "viewport": "768x1024",
+      "page": "zh/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "kind": "detail-responsive",
+      "note": "first screen"
+    },
+    {
+      "file": "facts__en__BG-01__1440.png",
+      "url": "/__preview__/screenshots/facts__en__BG-01__1440.png",
+      "sha256": "deb94aec8f60f9e00dfb9517158f7d873fab3bc487a34c813795deee1e4c8d7d",
+      "bytes": 96036,
+      "viewport": "1440x900",
+      "page": "en/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "kind": "facts-panel",
+      "note": "guide facts panel"
+    },
+    {
+      "file": "home__ar__1440.png",
+      "url": "/__preview__/screenshots/home__ar__1440.png",
+      "sha256": "a09aeb91eefe95374ba814aa1106c011c277962f4ae7611018db58a74a666b33",
+      "bytes": 227157,
+      "viewport": "1440x900",
+      "page": "ar/index.html",
+      "kind": "home",
+      "note": "homepage first screen"
+    },
+    {
+      "file": "home__ar__360.png",
+      "url": "/__preview__/screenshots/home__ar__360.png",
+      "sha256": "5bb96e66ed67abc10bed134958b99ee5c8bf5db34e598de5fdb71d72c1432ae8",
+      "bytes": 125671,
+      "viewport": "360x800",
+      "page": "ar/index.html",
+      "kind": "home-responsive",
+      "note": "homepage first screen"
+    },
+    {
+      "file": "home__ar__390.png",
+      "url": "/__preview__/screenshots/home__ar__390.png",
+      "sha256": "63de9c4eb9a7e856072317a76656a1b214496e3d55bc121a6f3ef5a739d6d4fa",
+      "bytes": 150520,
+      "viewport": "390x844",
+      "page": "ar/index.html",
+      "kind": "home",
+      "note": "homepage first screen"
+    },
+    {
+      "file": "home__ar__768.png",
+      "url": "/__preview__/screenshots/home__ar__768.png",
+      "sha256": "76647f4a86fad637ec2190899d71947688b3122bc478817e7634b177f6c52f7a",
+      "bytes": 273981,
+      "viewport": "768x1024",
+      "page": "ar/index.html",
+      "kind": "home-responsive",
+      "note": "homepage first screen"
+    },
+    {
+      "file": "home__de__1440.png",
+      "url": "/__preview__/screenshots/home__de__1440.png",
+      "sha256": "4ef9d3f04599fcabad66e3a7d34492e1d549bf5c93304737e27b1816dd625045",
+      "bytes": 246890,
+      "viewport": "1440x900",
+      "page": "de/index.html",
+      "kind": "home",
+      "note": "homepage first screen"
+    },
+    {
+      "file": "home__de__390.png",
+      "url": "/__preview__/screenshots/home__de__390.png",
+      "sha256": "66520022726535eb1235d069a86a40b64355801592399cddb96a283dcb175cc4",
+      "bytes": 106248,
+      "viewport": "390x844",
+      "page": "de/index.html",
+      "kind": "home",
+      "note": "homepage first screen"
+    },
+    {
+      "file": "home__en__1440.png",
+      "url": "/__preview__/screenshots/home__en__1440.png",
+      "sha256": "2ee661785df71a677fe79d8a6dfbcae017be32cbbf2120a7ca8e00b2bba0a86d",
+      "bytes": 303485,
+      "viewport": "1440x900",
+      "page": "index.html",
+      "kind": "home",
+      "note": "homepage first screen"
+    },
+    {
+      "file": "home__en__360.png",
+      "url": "/__preview__/screenshots/home__en__360.png",
+      "sha256": "cc4bae809a0fbaa05e7462fa9e1ed84f47b443688391de1e573f6a2d49f1195e",
+      "bytes": 57102,
+      "viewport": "360x800",
+      "page": "index.html",
+      "kind": "home-responsive",
+      "note": "homepage first screen"
+    },
+    {
+      "file": "home__en__390.png",
+      "url": "/__preview__/screenshots/home__en__390.png",
+      "sha256": "e6b0d92f028938452ca4ff72e6c7db068ce6f89e76680d097c4e75e9c3a5e15a",
+      "bytes": 59024,
+      "viewport": "390x844",
+      "page": "index.html",
+      "kind": "home",
+      "note": "homepage first screen"
+    },
+    {
+      "file": "home__en__768.png",
+      "url": "/__preview__/screenshots/home__en__768.png",
+      "sha256": "15b7783bee4cd272bde891ae4bf70423bca58a868f48f27350b5b444d2cfec53",
+      "bytes": 325672,
+      "viewport": "768x1024",
+      "page": "index.html",
+      "kind": "home-responsive",
+      "note": "homepage first screen"
+    },
+    {
+      "file": "home__es__1440.png",
+      "url": "/__preview__/screenshots/home__es__1440.png",
+      "sha256": "5fe7d7a8c4daeaed792d197450f218e75e0ca3a57a651e709a22a9d5c49c426e",
+      "bytes": 248994,
+      "viewport": "1440x900",
+      "page": "es/index.html",
+      "kind": "home",
+      "note": "homepage first screen"
+    },
+    {
+      "file": "home__es__390.png",
+      "url": "/__preview__/screenshots/home__es__390.png",
+      "sha256": "ab89d7770a3a9c4ad30c4246a7e6a82472af72bb9064358a300ec667015aefd6",
+      "bytes": 108480,
+      "viewport": "390x844",
+      "page": "es/index.html",
+      "kind": "home",
+      "note": "homepage first screen"
+    },
+    {
+      "file": "home__fr__1440.png",
+      "url": "/__preview__/screenshots/home__fr__1440.png",
+      "sha256": "5122469eba9fdcfefc0d7d88d499ff3364d613494d0db7f3f3906e176f291e44",
+      "bytes": 250450,
+      "viewport": "1440x900",
+      "page": "fr/index.html",
+      "kind": "home",
+      "note": "homepage first screen"
+    },
+    {
+      "file": "home__fr__390.png",
+      "url": "/__preview__/screenshots/home__fr__390.png",
+      "sha256": "1cc918beef6b7cc1cc85cde3b587d9c3ed3a0a6b7559b055e5bdaff25db19915",
+      "bytes": 110658,
+      "viewport": "390x844",
+      "page": "fr/index.html",
+      "kind": "home",
+      "note": "homepage first screen"
+    },
+    {
+      "file": "home__id__1440.png",
+      "url": "/__preview__/screenshots/home__id__1440.png",
+      "sha256": "fb4fa11a5f57c404e34ca9a68f67d9ee9fcab46d0b205a305adfe94c0b04c316",
+      "bytes": 242402,
+      "viewport": "1440x900",
+      "page": "id/index.html",
+      "kind": "home",
+      "note": "homepage first screen"
+    },
+    {
+      "file": "home__id__390.png",
+      "url": "/__preview__/screenshots/home__id__390.png",
+      "sha256": "38504761608b733555b453bc162332aa842eff37e606796e4db4b55d41c97c9d",
+      "bytes": 110387,
+      "viewport": "390x844",
+      "page": "id/index.html",
+      "kind": "home",
+      "note": "homepage first screen"
+    },
+    {
+      "file": "home__ja__1440.png",
+      "url": "/__preview__/screenshots/home__ja__1440.png",
+      "sha256": "067bf3e82be5fa6a88d1c4688e6fbc32aa21069fc1d2176be5c88f8e1025c534",
+      "bytes": 253791,
+      "viewport": "1440x900",
+      "page": "ja/index.html",
+      "kind": "home",
+      "note": "homepage first screen"
+    },
+    {
+      "file": "home__ja__390.png",
+      "url": "/__preview__/screenshots/home__ja__390.png",
+      "sha256": "567fb44f943005f97cc9607d97696c05a36a197280812d279506b8021fb22af6",
+      "bytes": 124349,
+      "viewport": "390x844",
+      "page": "ja/index.html",
+      "kind": "home",
+      "note": "homepage first screen"
+    },
+    {
+      "file": "home__ko__1440.png",
+      "url": "/__preview__/screenshots/home__ko__1440.png",
+      "sha256": "60f44c6c93d305fceedcea354f0f002f8eead6db6aa5599f53fd032ccf065717",
+      "bytes": 228963,
+      "viewport": "1440x900",
+      "page": "ko/index.html",
+      "kind": "home",
+      "note": "homepage first screen"
+    },
+    {
+      "file": "home__ko__390.png",
+      "url": "/__preview__/screenshots/home__ko__390.png",
+      "sha256": "01da35c840aca60fb6951d408dc9e6e7348dd8944666e81dfbc450b37d95d6a5",
+      "bytes": 149328,
+      "viewport": "390x844",
+      "page": "ko/index.html",
+      "kind": "home",
+      "note": "homepage first screen"
+    },
+    {
+      "file": "home__pt-br__1440.png",
+      "url": "/__preview__/screenshots/home__pt-br__1440.png",
+      "sha256": "ce651682c5cc1b6b5aa06b60c7c3556405be469897b54f58a0b6fd3c38ab8285",
+      "bytes": 249915,
+      "viewport": "1440x900",
+      "page": "pt-br/index.html",
+      "kind": "home",
+      "note": "homepage first screen"
+    },
+    {
+      "file": "home__pt-br__390.png",
+      "url": "/__preview__/screenshots/home__pt-br__390.png",
+      "sha256": "ec047ed5671a4a8eaa6bbcf5ce7083ff6aa9d479a49ca8c4bf51a6d2b93e08fa",
+      "bytes": 109233,
+      "viewport": "390x844",
+      "page": "pt-br/index.html",
+      "kind": "home",
+      "note": "homepage first screen"
+    },
+    {
+      "file": "home__th__1440.png",
+      "url": "/__preview__/screenshots/home__th__1440.png",
+      "sha256": "b5cc3afc02afbc9e3b94d8eee686ddd853df32f22a7e9eba787d3f509e247799",
+      "bytes": 246162,
+      "viewport": "1440x900",
+      "page": "th/index.html",
+      "kind": "home",
+      "note": "homepage first screen"
+    },
+    {
+      "file": "home__th__360.png",
+      "url": "/__preview__/screenshots/home__th__360.png",
+      "sha256": "318743c39eeea3d66ace1455d1e9158f226e7479275c3817932aa45de5b245dd",
+      "bytes": 100747,
+      "viewport": "360x800",
+      "page": "th/index.html",
+      "kind": "home-responsive",
+      "note": "homepage first screen"
+    },
+    {
+      "file": "home__th__390.png",
+      "url": "/__preview__/screenshots/home__th__390.png",
+      "sha256": "abc8b8f19b0f72246cf13e717e42a131ed3b34431b30292d413891ff6a1b89e9",
+      "bytes": 126323,
+      "viewport": "390x844",
+      "page": "th/index.html",
+      "kind": "home",
+      "note": "homepage first screen"
+    },
+    {
+      "file": "home__th__768.png",
+      "url": "/__preview__/screenshots/home__th__768.png",
+      "sha256": "cee16c88d8d1f2156e38a87071e6d944a58507c2f8456dd2e822aff941dd4012",
+      "bytes": 299757,
+      "viewport": "768x1024",
+      "page": "th/index.html",
+      "kind": "home-responsive",
+      "note": "homepage first screen"
+    },
+    {
+      "file": "home__vi__1440.png",
+      "url": "/__preview__/screenshots/home__vi__1440.png",
+      "sha256": "94b53c6f523c953c766a8f50a6e2c3a6a7f40cc1acd743f8f6231b86e2850b4f",
+      "bytes": 245110,
+      "viewport": "1440x900",
+      "page": "vi/index.html",
+      "kind": "home",
+      "note": "homepage first screen"
+    },
+    {
+      "file": "home__vi__390.png",
+      "url": "/__preview__/screenshots/home__vi__390.png",
+      "sha256": "a5011297715e9fc8e1c4b6af01c71c67e9e9fd10663ab325296507035d21fb59",
+      "bytes": 129035,
+      "viewport": "390x844",
+      "page": "vi/index.html",
+      "kind": "home",
+      "note": "homepage first screen"
+    },
+    {
+      "file": "home__zh__1440.png",
+      "url": "/__preview__/screenshots/home__zh__1440.png",
+      "sha256": "0b53ab95e946a4e686a8cb7b9ac8ea0fe136535c344426d75bb31e8fc06745bf",
+      "bytes": 246579,
+      "viewport": "1440x900",
+      "page": "zh/index.html",
+      "kind": "home",
+      "note": "homepage first screen"
+    },
+    {
+      "file": "home__zh__360.png",
+      "url": "/__preview__/screenshots/home__zh__360.png",
+      "sha256": "16301a8051e509cad800dbba8276a1956575d5f20ff43f84c3c4384be5e96036",
+      "bytes": 122086,
+      "viewport": "360x800",
+      "page": "zh/index.html",
+      "kind": "home-responsive",
+      "note": "homepage first screen"
+    },
+    {
+      "file": "home__zh__390.png",
+      "url": "/__preview__/screenshots/home__zh__390.png",
+      "sha256": "c0fb2c2c91b20a321e45164626b02435b6f9283e1faf45e9b12c2ff38b2ef99a",
+      "bytes": 150749,
+      "viewport": "390x844",
+      "page": "zh/index.html",
+      "kind": "home",
+      "note": "homepage first screen"
+    },
+    {
+      "file": "home__zh__768.png",
+      "url": "/__preview__/screenshots/home__zh__768.png",
+      "sha256": "faaad8b00fb703b000387f74242ec0536d88458783dc602705e962ebff139bd9",
+      "bytes": 291768,
+      "viewport": "768x1024",
+      "page": "zh/index.html",
+      "kind": "home-responsive",
+      "note": "homepage first screen"
+    },
+    {
+      "file": "section__guides__1440.png",
+      "url": "/__preview__/screenshots/section__guides__1440.png",
+      "sha256": "949a67dbb1ea0225bdf3c04a40bd46754c89ef4b6937f22052200cebd2c01ba6",
+      "bytes": 544973,
+      "viewport": "1440x900",
+      "page": "en/guides/index.html",
+      "kind": "section",
+      "note": "section first screen"
+    },
+    {
+      "file": "section__guides__360.png",
+      "url": "/__preview__/screenshots/section__guides__360.png",
+      "sha256": "2a976ca270b3710f86d57fea8b3073976c23bdb799f4e08e5d636c50112b6799",
+      "bytes": 51471,
+      "viewport": "360x800",
+      "page": "en/guides/index.html",
+      "kind": "section",
+      "note": "section first screen"
+    },
+    {
+      "file": "section__guides__390.png",
+      "url": "/__preview__/screenshots/section__guides__390.png",
+      "sha256": "091b67b87731a7761e1ac3c4fb411816bd5a6da93cb061fdc037655021733f16",
+      "bytes": 55910,
+      "viewport": "390x844",
+      "page": "en/guides/index.html",
+      "kind": "section",
+      "note": "section first screen"
+    },
+    {
+      "file": "section__guides__768.png",
+      "url": "/__preview__/screenshots/section__guides__768.png",
+      "sha256": "a2d5649122a76a1e07b05a97f6062d1c8cfa0b0738b34ab7ec714b353ca1245e",
+      "bytes": 262544,
+      "viewport": "768x1024",
+      "page": "en/guides/index.html",
+      "kind": "section",
+      "note": "section first screen"
+    },
+    {
+      "file": "section__vehicles__1440.png",
+      "url": "/__preview__/screenshots/section__vehicles__1440.png",
+      "sha256": "82047c5f6a49bd05c2230936830256bee9472238ffae31d111d048e6aca7dd0a",
+      "bytes": 368462,
+      "viewport": "1440x900",
+      "page": "en/vehicles/index.html",
+      "kind": "section",
+      "note": "section first screen"
+    },
+    {
+      "file": "section__vehicles__360.png",
+      "url": "/__preview__/screenshots/section__vehicles__360.png",
+      "sha256": "ffdda2be1a38935bd66f8b5aaa961d80ec80bc38edcc49c8dbc55ba46973e872",
+      "bytes": 55122,
+      "viewport": "360x800",
+      "page": "en/vehicles/index.html",
+      "kind": "section",
+      "note": "section first screen"
+    },
+    {
+      "file": "section__vehicles__390.png",
+      "url": "/__preview__/screenshots/section__vehicles__390.png",
+      "sha256": "ed836fb5afd43f5a95fb019dbd8b99a4879f13f5341368e922410a0c99e672a5",
+      "bytes": 56514,
+      "viewport": "390x844",
+      "page": "en/vehicles/index.html",
+      "kind": "section",
+      "note": "section first screen"
+    },
+    {
+      "file": "section__vehicles__768.png",
+      "url": "/__preview__/screenshots/section__vehicles__768.png",
+      "sha256": "aeff4f8d1cc704244ca19402aa7ea2cea3715aa98235c38d6f21012d6e82b0b1",
+      "bytes": 228907,
+      "viewport": "768x1024",
+      "page": "en/vehicles/index.html",
+      "kind": "section",
+      "note": "section first screen"
+    },
+    {
+      "file": "table__ar__BG-01__360__left.png",
+      "url": "/__preview__/screenshots/table__ar__BG-01__360__left.png",
+      "sha256": "51902653202c2c3cb543284e9dec3d21469a14e27a5e7c9ced9d97823ac8a9a3",
+      "bytes": 79011,
+      "viewport": "360x800",
+      "page": "ar/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "kind": "table-scroll",
+      "note": "table scrolled left"
+    },
+    {
+      "file": "table__ar__BG-01__360__right.png",
+      "url": "/__preview__/screenshots/table__ar__BG-01__360__right.png",
+      "sha256": "98e7798a07025b64f53c300915e161c3208ceb63b2bbd509c888a23603cca315",
+      "bytes": 74154,
+      "viewport": "360x800",
+      "page": "ar/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "kind": "table-scroll",
+      "note": "table scrolled right"
+    },
+    {
+      "file": "table__en__BG-01__360__left.png",
+      "url": "/__preview__/screenshots/table__en__BG-01__360__left.png",
+      "sha256": "4b7dcdac1a2a83e77d420cb6eefb90922a650e3b84e7ebedff8fc9310c55d6dc",
+      "bytes": 74581,
+      "viewport": "360x800",
+      "page": "en/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "kind": "table-scroll",
+      "note": "table scrolled left"
+    },
+    {
+      "file": "table__en__BG-01__360__right.png",
+      "url": "/__preview__/screenshots/table__en__BG-01__360__right.png",
+      "sha256": "ba2812fa07da77d7b8767234c6d55a008ca460f4423e3026ad6f0459e27937d5",
+      "bytes": 68612,
+      "viewport": "360x800",
+      "page": "en/guides/morocco-pickup-import-eligibility-and-clearance-path.html",
+      "kind": "table-scroll",
+      "note": "table scrolled right"
+    },
+    {
+      "file": "table__en__FV-04__360__left.png",
+      "url": "/__preview__/screenshots/table__en__FV-04__360__left.png",
+      "sha256": "8a5c4900c8c431e7fa4300b2b5aa4a708509f00d0bc5ac7b894a2abd03058d8c",
+      "bytes": 75540,
+      "viewport": "360x800",
+      "page": "en/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "kind": "table-scroll",
+      "note": "table scrolled left"
+    },
+    {
+      "file": "table__en__FV-04__360__right.png",
+      "url": "/__preview__/screenshots/table__en__FV-04__360__right.png",
+      "sha256": "578c042c046cb76321217e3e190f7f5893101c7ec7b8e02618d711cbb0a32a34",
+      "bytes": 65901,
+      "viewport": "360x800",
+      "page": "en/vehicles/mitsubishi-l200-2027-peru-six-variant-matrix.html",
+      "kind": "table-scroll",
+      "note": "table scrolled right"
+    }
+  ]
+}

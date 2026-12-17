@@ -1,0 +1,16 @@
+/* Independent static-site UI. No admin studio, telemetry, remote code or automatic redirects. */
+(()=>{'use strict';
+const all=(q)=>Array.from(document.querySelectorAll(q));
+const cards=()=>all('[data-vehicle-card]');
+const filters=all('[data-filter]');
+const search=document.querySelector('[data-vehicle-search]');
+function filter(){const q=(search?.value||'').trim().toLowerCase();let n=0;cards().forEach(c=>{const ok=(!q||c.textContent.toLowerCase().includes(q))&&filters.every(f=>!f.value||(f.dataset.filter==='category'?(c.dataset.bodyScope?c.dataset.bodyScope.split(' ').includes(f.value):(c.dataset.category||'').toLowerCase().includes(f.value.toLowerCase())):f.dataset.filter==='energy'?(c.dataset.powertrain||'').split(' ').includes(f.value):(c.dataset[f.dataset.filter]||'').toLowerCase().includes(f.value.toLowerCase())));c.hidden=!ok;if(ok)n++;});const count=document.querySelector('[data-vehicle-count]');if(count)count.textContent=String(n);}
+filters.forEach(f=>f.addEventListener('change',filter));search?.addEventListener('input',filter);
+// Brand links use only the current published filter-option whitelist.
+if(search){const bf=filters.find(f=>f.dataset.filter==='brand');const requested=new URLSearchParams(location.search||'').get('brand');if(bf&&requested){const allowed=Array.from(bf.options).find(o=>o.value&&o.value===requested);if(allowed){bf.value=allowed.value;filter();}}}
+
+const gs=document.querySelector('[data-guide-search]');gs?.addEventListener('input',()=>{const q=gs.value.trim().toLowerCase();let n=0;all('.guide-grid .guide-card').forEach(c=>{c.hidden=!c.textContent.toLowerCase().includes(q);if(!c.hidden)n++;});const count=document.querySelector('[data-guide-count]');if(count)count.textContent=String(n);});
+all('[data-card-link]').forEach(c=>{function go(e){if(e.target.closest('a,button,input,select,textarea'))return;location.assign(c.dataset.cardLink);}c.addEventListener('click',go);c.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target===c)location.assign(c.dataset.cardLink);});});
+all('.language-switch').forEach(nav=>{const links=Array.from(nav.querySelectorAll('a[href]'));if(!links.length)return;const select=document.createElement('select');select.setAttribute('aria-label','Language');links.forEach(a=>{const o=document.createElement('option');o.value=a.getAttribute('href');o.textContent=a.textContent;o.selected=a.getAttribute('aria-current')==='true'||(a.pathname===location.pathname);select.append(o);});select.addEventListener('change',()=>location.assign(select.value));const label=document.createElement('label');label.className='language-wheel';label.append(select);nav.prepend(label);nav.classList.add('is-wheel');});
+const form=document.querySelector('[data-lead-form]');if(form){form.addEventListener('submit',e=>{e.preventDefault();if(!form.reportValidity())return;const number=(form.dataset.whatsappNumber||'').replace(/\D/g,'');if(number.length<8)return;const p=Object.fromEntries(new FormData(form));const lines=['AutoBridge Export inquiry',...Object.entries(p).map(([k,v])=>k+': '+v),'Source page: '+location.href];window.open('https://wa.me/'+number+'?text='+encodeURIComponent(lines.join('\n')),'_blank','noopener,noreferrer');});}
+})();

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" role="img" aria-label="WULING BINGO development vehicle visual">
+  <rect width="760" height="420" rx="24" fill="#f5f5f7"/>
+  <path d="M54 318h652" stroke="#d2d2d7" stroke-width="12" stroke-linecap="round"/>
+  <path d="M132 280h480c35 0 65-23 74-57l9-36c5-19-10-37-30-37H504c-27 0-54-10-75-28l-27-23H286c-40 0-76 25-91 62l-31 78-52 17c-22 7-12 24 20 24Z" fill="#cc5f77"/>
+  <path d="M250 142h158c28 0 55 10 76 29l58 52H204l22-48c8-20 18-33 24-33Z" fill="#e7f0f7"/>
+  <path d="M528 223h106l-19-38c-10-19-29-31-51-31h-78l42 69Z" fill="#dce8f0" opacity=".92"/>
+  <rect x="108" y="82" width="178" height="34" rx="17" fill="#fff"/>
+  <text x="126" y="105" fill="#1d1d1f" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="800">WULING BINGO</text>
+  <rect x="588" y="82" width="86" height="34" rx="17" fill="#0071e3"/>
+  <text x="611" y="105" fill="#fff" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="900">HATCH</text>
+  <circle cx="236" cy="288" r="58" fill="#26302d"/>
+  <circle cx="236" cy="288" r="25" fill="#fff"/>
+  <circle cx="558" cy="288" r="58" fill="#26302d"/>
+  <circle cx="558" cy="288" r="25" fill="#fff"/>
+</svg>

@@ -1,0 +1,126 @@
+{
+  "status": "PASS",
+  "case_count": 17,
+  "compat_identical_aliases_accepted": true,
+  "cases": [
+    {
+      "case": "missing_table_caption",
+      "expected": "ContractError",
+      "observed": "ContractError",
+      "message": "table caption missing: The six versions in the order the official table lists them",
+      "blocked": true
+    },
+    {
+      "case": "table_row_column_mismatch",
+      "expected": "ContractError",
+      "observed": "ContractError",
+      "message": "table row/column mismatch: The six versions in the order the official table lists them",
+      "blocked": true
+    },
+    {
+      "case": "missing_modification_disclosure",
+      "expected": "ContractError",
+      "observed": "ContractError",
+      "message": "image field missing: hero/modification_disclosure",
+      "blocked": true
+    },
+    {
+      "case": "missing_image_credit",
+      "expected": "ContractError",
+      "observed": "ContractError",
+      "message": "image field missing: hero/credit",
+      "blocked": true
+    },
+    {
+      "case": "missing_retrieved_at",
+      "expected": "ContractError",
+      "observed": "ContractError",
+      "message": "page source retrieved_at missing: FV-04/S01",
+      "blocked": true
+    },
+    {
+      "case": "unmapped_fact_id",
+      "expected": "ContractError",
+      "observed": "ContractError",
+      "message": "unmapped fact/source id FV04-F-999 in FV-04",
+      "blocked": true
+    },
+    {
+      "case": "cross_article_fact_id",
+      "expected": "ContractError",
+      "observed": "ContractError",
+      "message": "unmapped fact/source id FV02-F-001 in FV-04",
+      "blocked": true
+    },
+    {
+      "case": "conflict_path_aliases",
+      "expected": "ContractError",
+      "observed": "ContractError",
+      "message": "image path conflict: FV-02-HERO: conflicting/path.jpg != deliveries/ABT-20261213-01/AI1/COLLECTION/IMAGES/FV-02-hero-ranger-4x4.jpg",
+      "blocked": true
+    },
+    {
+      "case": "conflict_gate_aliases",
+      "expected": "ContractError",
+      "observed": "ContractError",
+      "message": "image gate_match conflict: FV-02-HERO: PASS != CONDITIONAL",
+      "blocked": true
+    },
+    {
+      "case": "missing_both_path_aliases",
+      "expected": "ContractError",
+      "observed": "ContractError",
+      "message": "image path/local_path missing: FV-02-HERO",
+      "blocked": true
+    },
+    {
+      "case": "missing_both_gate_aliases",
+      "expected": "ContractError",
+      "observed": "ContractError",
+      "message": "image gate_match/gate_model_match missing: FV-02-HERO",
+      "blocked": true
+    },
+    {
+      "case": "license_gate_not_pass",
+      "expected": "ContractError",
+      "observed": "ContractError",
+      "message": "image license gate not PASS: FV-02-HERO: FAIL",
+      "blocked": true
+    },
+    {
+      "case": "image_sha_mismatch",
+      "expected": "ContractError",
+      "observed": "ContractError",
+      "message": "image hash mismatch: deliveries/ABT-20261213-01/AI1/COLLECTION/IMAGES/FV-02-hero-ranger-4x4.jpg",
+      "blocked": true
+    },
+    {
+      "case": "image_bytes_mismatch",
+      "expected": "ContractError",
+      "observed": "ContractError",
+      "message": "image bytes mismatch: deliveries/ABT-20261213-01/AI1/COLLECTION/IMAGES/FV-02-hero-ranger-4x4.jpg",
+      "blocked": true
+    },
+    {
+      "case": "page_bytes_mismatch",
+      "expected": "ContractError",
+      "observed": "ContractError",
+      "message": "page bytes mismatch: deliveries/ABT-20261213-01/AI2/FV-02/en.json",
+      "blocked": true
+    },
+    {
+      "case": "page_sha_mismatch",
+      "expected": "ContractError",
+      "observed": "ContractError",
+      "message": "page hash mismatch: deliveries/ABT-20261213-01/AI2/FV-02/en.json",
+      "blocked": true
+    },
+    {
+      "case": "page_total_bytes_mismatch",
+      "expected": "ContractError",
+      "observed": "ContractError",
+      "message": "READY page_bytes_total mismatch: 2281051 != 2281052",
+      "blocked": true
+    }
+  ]
+}

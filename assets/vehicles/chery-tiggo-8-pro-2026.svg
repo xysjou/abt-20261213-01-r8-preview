@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" role="img" aria-label="CHERY TIGGO 8 development vehicle visual">
+  <rect width="760" height="420" rx="24" fill="#f5f5f7"/>
+  <path d="M54 318h652" stroke="#d2d2d7" stroke-width="12" stroke-linecap="round"/>
+  <path d="M116 280h526c29 0 54-19 62-47l15-48c6-19-8-38-29-38H524c-29 0-58-11-80-31l-30-26H262c-42 0-78 27-90 67l-25 80-48 17c-22 8-13 26 17 26Z" fill="#8f2f45"/>
+  <path d="M250 142h158c28 0 55 10 76 29l58 52H204l22-48c8-20 18-33 24-33Z" fill="#e7f0f7"/>
+  <path d="M528 223h106l-19-38c-10-19-29-31-51-31h-78l42 69Z" fill="#dce8f0" opacity=".92"/>
+  <rect x="108" y="82" width="178" height="34" rx="17" fill="#fff"/>
+  <text x="126" y="105" fill="#1d1d1f" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="800">CHERY TIGGO 8</text>
+  <rect x="588" y="82" width="86" height="34" rx="17" fill="#f5a524"/>
+  <text x="611" y="105" fill="#fff" font-family="Inter, Arial, sans-serif" font-size="15" font-weight="900">SUV</text>
+  <circle cx="236" cy="288" r="58" fill="#26302d"/>
+  <circle cx="236" cy="288" r="25" fill="#fff"/>
+  <circle cx="558" cy="288" r="58" fill="#26302d"/>
+  <circle cx="558" cy="288" r="25" fill="#fff"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" role="img" aria-label="Vehicle illustration">
+  <rect width="760" height="420" rx="24" fill="#f4f7f3"/>
+  <path d="M104 286h548c27 0 50-18 57-44l11-43H530v-55H310c-48 0-90 31-104 77l-10 32-92 16c-22 4-23 17 0 17Z" fill="#0b8f74"/>
+  <path d="M250 150h155c27 0 53 10 73 28l57 52H204l22-48c8-19 17-32 24-32Z" fill="#dff3ec"/>
+  <circle cx="236" cy="294" r="58" fill="#26302d"/>
+  <circle cx="236" cy="294" r="25" fill="#ffffff"/>
+  <circle cx="558" cy="294" r="58" fill="#26302d"/>
+  <circle cx="558" cy="294" r="25" fill="#ffffff"/>
+  <path d="M126 344h520" stroke="#d9e0dc" stroke-width="12" stroke-linecap="round"/>
+</svg>

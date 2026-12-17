@@ -1,0 +1,298 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "name": "build_page_count_48",
+      "ok": true,
+      "detail": "48"
+    },
+    {
+      "name": "build_image_count_8",
+      "ok": true,
+      "detail": "8"
+    },
+    {
+      "name": "build_fact_rows_888",
+      "ok": true,
+      "detail": "888"
+    },
+    {
+      "name": "build_source_rows_516",
+      "ok": true,
+      "detail": "516"
+    },
+    {
+      "name": "build_table_rows_36",
+      "ok": true,
+      "detail": "36"
+    },
+    {
+      "name": "build_disclosure_rows_96",
+      "ok": true,
+      "detail": "96"
+    },
+    {
+      "name": "sitemap_2504",
+      "ok": true,
+      "detail": "{\"base_count\": 2456, \"new_count\": 2504, \"added\": 48}"
+    },
+    {
+      "name": "manifest_updated_71",
+      "ok": true,
+      "detail": "{\"base_entries\": 2703, \"merged_entries\": 2759, \"updated_objects\": 71}"
+    },
+    {
+      "name": "page_fields_all_48",
+      "ok": true,
+      "detail": "0 field issues"
+    },
+    {
+      "name": "table_total_36",
+      "ok": true,
+      "detail": "36"
+    },
+    {
+      "name": "source_total_516",
+      "ok": true,
+      "detail": "516"
+    },
+    {
+      "name": "fact_total_888",
+      "ok": true,
+      "detail": "888"
+    },
+    {
+      "name": "disclosure_total_96",
+      "ok": true,
+      "detail": "96"
+    },
+    {
+      "name": "figure_total_96",
+      "ok": true,
+      "detail": "96"
+    },
+    {
+      "name": "whitelist_no_banned_tokens",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "credit_no_duplicate",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "sitemap_2504_unique",
+      "ok": true,
+      "detail": "2504/2504"
+    },
+    {
+      "name": "sitemap_new_48",
+      "ok": true,
+      "detail": "48"
+    },
+    {
+      "name": "sitemap_lastmod",
+      "ok": true,
+      "detail": "48"
+    },
+    {
+      "name": "home_counts_97_107",
+      "ok": true,
+      "detail": "root counts"
+    },
+    {
+      "name": "home_view_all_97_107",
+      "ok": true,
+      "detail": "view all"
+    },
+    {
+      "name": "home_new_cards",
+      "ok": true,
+      "detail": "root card links"
+    },
+    {
+      "name": "home_card_text_4",
+      "ok": true,
+      "detail": "card_text"
+    },
+    {
+      "name": "home_titles_all_languages",
+      "ok": true,
+      "detail": "localized home titles"
+    },
+    {
+      "name": "home_markers_unchanged",
+      "ok": true,
+      "detail": "[{\"path\": \"index.html\", \"markers_before\": 16, \"markers_after\": 16}, {\"path\": \"fr/index.html\", \"markers_before\": 16, \"markers_after\": 16}, {\"path\": \"de/index.html\", \"markers_before\": 16, \"markers_after\": 16}, {\"path\": \"es/index.html\", \"markers_before\": 16, \"markers_after\": 16}, {\"path\": \"pt-br/index.html\", \"markers_before\": 16, \"markers_after\": 16}, {\"path\": \"ja/index.html\", \"markers_before\": 16, \"markers_after\": 16}, {\"path\": \"ko/index.html\", \"markers_before\": 16, \"markers_after\": 16}, {\"path\": \"vi/index.html\", \"markers_before\": 16, \"markers_after\": 16}, {\"path\": \"th/index.html\", \"markers_before\": 16, \"markers_after\": 16}, {\"path\": \"id/index.html\", \"markers_before\": 16, \"markers_after\": 16}, {\"path\": \"ar/index.html\", \"markers_before\": 16, \"markers_after\": 16}, {\"path\": \"zh/index.html\", \"markers_before\": 16, \"markers_after\": 16}]"
+    },
+    {
+      "name": "section_counts",
+      "ok": true,
+      "detail": "section counts"
+    },
+    {
+      "name": "section_markers_unchanged",
+      "ok": true,
+      "detail": "[{\"path\": \"en/vehicles/index.html\", \"markers_before\": 8, \"markers_after\": 8}, {\"path\": \"en/guides/index.html\", \"markers_before\": 8, \"markers_after\": 8}]"
+    },
+    {
+      "name": "no_en_home_added",
+      "ok": true,
+      "detail": "en/index.html absent"
+    },
+    {
+      "name": "r7_fv04_alt_residue_zero",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "r7_credit_label_residue_zero",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "r7_html_residue_zero",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "aria_132_localized",
+      "ok": true,
+      "detail": "{\"total\": 132, \"issues\": []}"
+    },
+    {
+      "name": "aria_no_unlocalized_extra",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "out_is_isolated_generated_site",
+      "ok": true,
+      "detail": "/Users/shan/Doubao/chats/2026-12-17/new-chat/ABT-20261213-01-R8-preview/work/generated_site"
+    },
+    {
+      "name": "no_public_dir_in_source",
+      "ok": true,
+      "detail": "source public untouched"
+    },
+    {
+      "name": "v6_generator_preserved",
+      "ok": true,
+      "detail": "v6 hash"
+    },
+    {
+      "name": "content_commit_verified",
+      "ok": true,
+      "detail": "9f622c5f0d457a91724fabe889f54e512b1f9da4"
+    },
+    {
+      "name": "source_commit_verified",
+      "ok": true,
+      "detail": "2ae5690987306d19bb28839bc10a1e3450a5cc3d"
+    },
+    {
+      "name": "source_tree_bound",
+      "ok": true,
+      "detail": "bfceae57bb017bef1be98d5d1903837af100bfab"
+    },
+    {
+      "name": "image_gate_summary",
+      "ok": true,
+      "detail": "{\"gate_license_pass\": 8, \"gate_model_match_pass\": 4, \"gate_model_match_conditional\": 4}"
+    },
+    {
+      "name": "image_ready_normalized_keys",
+      "ok": true,
+      "detail": "key aliases"
+    },
+    {
+      "name": "image_targets_8_unique",
+      "ok": true,
+      "detail": "['assets/editorial/FV-02-hero-ranger-4x4.jpg', 'assets/editorial/FV-02-inline-ranger-interior.jpg', 'assets/editorial/FV-04-hero-mitsubishi-triton.jpg', 'assets/editorial/FV-04-inline-mitsubishi-triton-interior.jpg', 'assets/editorial/BG-01-hero-container-yard.jpg', 'assets/editorial/BG-01-inline-container-depot.jpg', 'assets/editorial/BG-03-hero-car-carrier.jpg', 'assets/editorial/BG-03-inline-car-carrier-deck.jpg']"
+    },
+    {
+      "name": "image_target_assets/editorial/FV-02-hero-ranger-4x4.jpg",
+      "ok": true,
+      "detail": "assets/editorial/FV-02-hero-ranger-4x4.jpg"
+    },
+    {
+      "name": "image_target_assets/editorial/FV-02-inline-ranger-interior.jpg",
+      "ok": true,
+      "detail": "assets/editorial/FV-02-inline-ranger-interior.jpg"
+    },
+    {
+      "name": "image_target_assets/editorial/FV-04-hero-mitsubishi-triton.jpg",
+      "ok": true,
+      "detail": "assets/editorial/FV-04-hero-mitsubishi-triton.jpg"
+    },
+    {
+      "name": "image_target_assets/editorial/FV-04-inline-mitsubishi-triton-interior.jpg",
+      "ok": true,
+      "detail": "assets/editorial/FV-04-inline-mitsubishi-triton-interior.jpg"
+    },
+    {
+      "name": "image_target_assets/editorial/BG-01-hero-container-yard.jpg",
+      "ok": true,
+      "detail": "assets/editorial/BG-01-hero-container-yard.jpg"
+    },
+    {
+      "name": "image_target_assets/editorial/BG-01-inline-container-depot.jpg",
+      "ok": true,
+      "detail": "assets/editorial/BG-01-inline-container-depot.jpg"
+    },
+    {
+      "name": "image_target_assets/editorial/BG-03-hero-car-carrier.jpg",
+      "ok": true,
+      "detail": "assets/editorial/BG-03-hero-car-carrier.jpg"
+    },
+    {
+      "name": "image_target_assets/editorial/BG-03-inline-car-carrier-deck.jpg",
+      "ok": true,
+      "detail": "assets/editorial/BG-03-inline-car-carrier-deck.jpg"
+    },
+    {
+      "name": "all_local_img_srcs_resolve",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "fact_sources_no_cross_article",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "fact_sources_nonempty",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "fact_sources_888",
+      "ok": true,
+      "detail": "888"
+    },
+    {
+      "name": "source_dates_516",
+      "ok": true,
+      "detail": "516"
+    }
+  ],
+  "failures": [],
+  "counts": {
+    "pages": 48,
+    "images": 8,
+    "facts": 888,
+    "sources": 516,
+    "tables": 36,
+    "disclosures": 96,
+    "figures": 96,
+    "sitemap": 2504,
+    "sitemap_new": 48,
+    "fv04_alt_residue": 0,
+    "aria_labels_localized": 132,
+    "credit_label_residue": 0
+  },
+  "test_site": "/Users/shan/Doubao/chats/2026-12-17/new-chat/ABT-20261213-01-R8-preview/work/generated_site",
+  "source_head": "2ae5690987306d19bb28839bc10a1e3450a5cc3d",
+  "content_head": "9f622c5f0d457a91724fabe889f54e512b1f9da4"
+}

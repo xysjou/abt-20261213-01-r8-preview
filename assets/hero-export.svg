@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 620" role="img" aria-label="Vehicle export marketplace">
+  <defs>
+    <linearGradient id="paint" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#0b8f74"/>
+      <stop offset="1" stop-color="#b94c34"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" x2="1">
+      <stop stop-color="#d9f2ea"/>
+      <stop offset="1" stop-color="#fff2d1"/>
+    </linearGradient>
+  </defs>
+  <rect x="40" y="70" width="900" height="430" rx="34" fill="#f4f7f3"/>
+  <path d="M160 358h570c42 0 80-25 96-64l34-83c7-17-5-36-24-36H620c-35 0-69-12-96-34l-54-44a90 90 0 0 0-57-20H300c-50 0-93 34-105 82l-29 115-48 34c-29 21-14 50 42 50Z" fill="url(#paint)"/>
+  <path d="M312 142h118c19 0 38 7 52 20l63 56H244l22-45c9-19 26-31 46-31Z" fill="url(#glass)"/>
+  <path d="M570 218h198l-19-37c-9-18-27-29-47-29H524l46 66Z" fill="url(#glass)"/>
+  <circle cx="270" cy="366" r="74" fill="#26302d"/>
+  <circle cx="270" cy="366" r="34" fill="#f4f7f3"/>
+  <circle cx="728" cy="366" r="74" fill="#26302d"/>
+  <circle cx="728" cy="366" r="34" fill="#f4f7f3"/>
+  <path d="M160 468h680" stroke="#d9e0dc" stroke-width="16" stroke-linecap="round"/>
+  <g fill="#16211f" opacity=".76">
+    <rect x="104" y="104" width="110" height="24" rx="12"/>
+    <rect x="750" y="110" width="90" height="24" rx="12"/>
+    <rect x="98" y="520" width="180" height="20" rx="10"/>
+    <rect x="680" y="520" width="210" height="20" rx="10"/>
+  </g>
+</svg>

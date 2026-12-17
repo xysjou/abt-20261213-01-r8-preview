@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "zip_path": "/Users/shan/Doubao/chats/2026-12-17/new-chat/r8/ABT-20261213-01_R8_EVIDENCE_FULL.zip",
+  "zip_bytes": 2325950,
+  "zip_bytes_expected": 2325950,
+  "zip_sha256": "622a32fe3852f5101dbbfbc0fd3a0332390ebb4e7751e495ba901be589b8dda2",
+  "zip_sha256_expected": "622a32fe3852f5101dbbfbc0fd3a0332390ebb4e7751e495ba901be589b8dda2",
+  "manifest_entry_count": 107,
+  "manifest_mismatches": [],
+  "all_107_managed_files_verified": true,
+  "ready_sha256": "8e1982c40279f00c264002f8645a010284a272ee079837bfd950ef88edfbb6b9",
+  "ready_sha256_expected": "8e1982c40279f00c264002f8645a010284a272ee079837bfd950ef88edfbb6b9",
+  "freeze_sha256": "15a17a81521fed2edc8b05ede834aa6de105aedae22660c6864723e0189874d7",
+  "freeze_sha256_expected": "15a17a81521fed2edc8b05ede834aa6de105aedae22660c6864723e0189874d7",
+  "pages": 48,
+  "images": 8,
+  "page_bytes_total": 2281051,
+  "page_bytes_total_expected": 2281051,
+  "work_content_root_matches_r8_inputs": true,
+  "work_copy_check_count": 57
+}
